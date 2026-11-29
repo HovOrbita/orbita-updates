@@ -14,7 +14,7 @@ foreach ($l in $lines) {
   if (-not $v) { $v = $all | Where-Object { $_.Language -eq 'ru-RU' } | Select-Object -First 1 }
   if (-not $v) { throw 'no ru-RU voice' }
   $s.Voice = $v
-  $s.Options.SpeakingRate = 1.08
+  $s.Options.SpeakingRate = 1.25
   $st = Await ($s.SynthesizeTextToStreamAsync($l.t)) ([Windows.Media.SpeechSynthesis.SpeechSynthesisStream])
   $r = New-Object Windows.Storage.Streams.DataReader($st.GetInputStreamAt(0))
   $n = Await ($r.LoadAsync([uint32]$st.Size)) ([uint32])
