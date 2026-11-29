@@ -53,6 +53,10 @@
           <button data-tab="watch" title="Список наблюдения"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
           <button data-tab="alerts" title="Оповещения"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></svg><span id="alertBadge" class="rail-badge"></span></button>
           <button data-tab="acct" title="Мои позиции на биржах (Binance, Bybit, Gate)"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16M11 13v2h2v-2"/></svg></button>
+          <button id="railJournal" title="Дневник трейдера: прибыль и убыток по дням, сделки, заметки"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM4 17a2 2 0 0 1 2-2h12M8 7h6M8 10.5l2 1.5 3-4"/></svg></button>
+          <button id="railLang" title="Язык / Language: RU ⇄ EN" style="font:600 11px system-ui;letter-spacing:.5px">RU</button>
+          <button id="railTour" title="Тур по программе: главные кнопки за минуту" style="font:700 14px system-ui">?</button>
+          <button id="railTg" title="Наш Telegram-канал: новости, обновления, поддержка"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M21 4 3 11l6 2.2M21 4l-3 16-9-6.8M21 4 9 13.2V19l3.2-3.4"/></svg></button>
           <button data-tab="cal" title="Календарь событий: ФРС, инфляция, занятость США и свои"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M8 14h2M14 14h2M8 17h2"/></svg></button>
           <button data-tab="objects" title="Дерево объектов"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 4h6v6H4zM4 14h6v6H4zM14 7h6M14 17h6"/></svg></button>
         </div>
@@ -63,10 +67,13 @@
   <div id="modal-root"></div>
   <div id="toasts"></div>
 
+  <script src="js/i18n-en.js"></script>
+  <script src="js/i18n.js"></script>
   <script src="js/icons.js"></script>
   <script src="js/util.js"></script>
   <script src="js/data.js"></script>
   <script src="js/indicators.js"></script>
+  <script src="js/script.js"></script>
   <script src="js/drawings.js"></script>
   <script src="js/ai.js"></script>
   <script src="js/chart.js"></script>
@@ -77,8 +84,11 @@
   <script src="js/news.js"></script>
   <script src="js/calendar.js"></script>
   <script src="js/accounts.js"></script>
+  <script src="js/journal.js"></script>
+  <script src="js/assistant.js"></script>
   <script src="js/updates.js"></script>
   <script src="js/phone.js"></script>
+  <script src="js/tour.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

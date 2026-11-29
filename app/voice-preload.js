@@ -1,0 +1,1 @@
+"use strict";const{contextBridge,ipcRenderer}=require("electron");contextBridge.exposeInMainWorld("engine",{emit:e=>ipcRenderer.send("asst-engine",e),onCmd:e=>ipcRenderer.on("asst-cmd",(r,n)=>e(n)),grammar:()=>ipcRenderer.invoke("asst-grammar")});

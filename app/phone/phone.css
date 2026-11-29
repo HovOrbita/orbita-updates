@@ -95,3 +95,7 @@ html.phone .menu.popover .menu-item { min-height: 42px; }
 /* всплывающие сообщения — сверху, чтобы не закрывали панель инструментов */
 html.phone #toasts { top: calc(54px + env(safe-area-inset-top)); bottom: auto; left: 8px; right: 8px; align-items: stretch; }
 html.phone .toast { max-width: none; }
+
+/* мобильное приложение (без компьютера): прячем то, что работает только с компьютером */
+html.app #phoneBtn, html.app #updBtn, html.app #railJournal, html.app #railTour, html.app #shotBtn { display: none !important; }
+html.app body { padding-top: env(safe-area-inset-top); }

@@ -28,7 +28,10 @@
       "vendor/**/*",
       "phone/**/*",
       "src/**/*",
-      "account-main.js"
+      "account-main.js",
+      "journal-main.js",
+      "voice-main.js",
+      "voice-preload.js"
     ],
     "win": {
       "target": "nsis"
@@ -42,7 +45,7 @@
       "category": "Finance"
     }
   },
-  "orbitaBuild": 202611232340,
-  "orbitaBuildLabel": "23.11 23:40",
+  "orbitaBuild": 202611300400,
+  "orbitaBuildLabel": "30.11 04:00",
   "orbitaUpdates": "HovOrbita/orbita-updates"
 }
