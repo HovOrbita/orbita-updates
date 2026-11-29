@@ -1,12 +1,12 @@
 {
-  "build": 202611291400,
-  "label": "29.11 14:00",
+  "build": 202611291900,
+  "label": "29.11 19:00",
   "file": "orbita-update.zip",
-  "size": 292907,
-  "sha256": "678c554c8e1d088288db278a14688892556f41f8230c4b8fcf82e226a5a98ca9",
+  "size": 307663,
+  "sha256": "f9d9e05345c469972716260d2844013dc144faba4fc36e45bda935ebbe8b8caf",
   "notes": [
-    "Тур для новичка: при первом запуске программа показывает главные кнопки. Повторить — кнопка «?» справа",
-    "Beginner tour: on first launch the program shows the main buttons. Repeat with the ? button on the right"
+    "Свои индикаторы на коде, как в TradingView: «Индикаторы» → «Написать свой индикатор (код)». Можно вставить простой Pine Script.",
+    "Custom code indicators, like in TradingView: Indicators → Write your own indicator (code). Simple Pine Scripts can be pasted."
   ],
-  "sig": "rcqyaMzbIxAsX6pGZhDIkPOhT7zfdc1OJ11uFG8txU1r7ZKlaBXvxGlMHE1xUOtcKTMYe74/4xVKLXQfC+vLAA=="
+  "sig": "iYcleksl0z8oFw7pChJuwP/dxNXy9ZP8Kjlv0qRRqODQrMLBfnDMFrb5bo+zLy+AhXmAyJ+Qd5d4MubvUCXbDw=="
 }
