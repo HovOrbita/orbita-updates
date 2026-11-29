@@ -1,4 +1,4 @@
-# Голос Windows (Microsoft Irina / Pavel, ru-RU) → WAV для каждой фразы
+# Windows voices (Microsoft Irina / Pavel, ru-RU) -> WAV per line
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Runtime.WindowsRuntime
 $null = [Windows.Media.SpeechSynthesis.SpeechSynthesizer, Windows.Media.SpeechSynthesis, ContentType = WindowsRuntime]
@@ -12,7 +12,7 @@ $lines = Get-Content -Raw -Encoding UTF8 lines.json | ConvertFrom-Json
 foreach ($l in $lines) {
   $v = $all | Where-Object { $_.Language -eq 'ru-RU' -and $_.DisplayName -like "*$($l.v)*" } | Select-Object -First 1
   if (-not $v) { $v = $all | Where-Object { $_.Language -eq 'ru-RU' } | Select-Object -First 1 }
-  if (-not $v) { throw 'нет русского голоса' }
+  if (-not $v) { throw 'no ru-RU voice' }
   $s.Voice = $v
   $s.Options.SpeakingRate = 1.08
   $st = Await ($s.SynthesizeTextToStreamAsync($l.t)) ([Windows.Media.SpeechSynthesis.SpeechSynthesisStream])
