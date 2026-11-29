@@ -1,0 +1,27 @@
+name: Orbita voiceover
+on:
+  push:
+    branches: [tts-src]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Русский голос Windows
+        shell: pwsh
+        run: |
+          Get-WindowsCapability -Online | Where-Object Name -like '*ru-RU*' | Format-Table Name, State
+          Add-WindowsCapability -Online -Name 'Language.TextToSpeech~~~ru-RU~0.0.1.0'
+      - name: Озвучка
+        shell: powershell
+        run: |
+          mkdir out
+          ./tts.ps1
+      - name: В ветку tts
+        shell: bash
+        run: |
+          cd out && git init -q -b tts && git add . && git -c user.name=orbita-bot -c user.email=bot@orbita.local commit -qm "voice ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" tts
