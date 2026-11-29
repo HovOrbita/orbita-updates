@@ -1,12 +1,12 @@
 {
-  "build": 202611281550,
-  "label": "28.11 15:50",
+  "build": 202611291400,
+  "label": "29.11 14:00",
   "file": "orbita-update.zip",
-  "size": 288656,
-  "sha256": "3ee1c358f7575048b52848c198b081acee65e627888f1b859851f18e72db932d",
+  "size": 292907,
+  "sha256": "678c554c8e1d088288db278a14688892556f41f8230c4b8fcf82e226a5a98ca9",
   "notes": [
-    "Телефон: после обновления программа больше не меняет адрес для телефона",
-    "Phone: the phone address no longer changes after an update"
+    "Тур для новичка: при первом запуске программа показывает главные кнопки. Повторить — кнопка «?» справа",
+    "Beginner tour: on first launch the program shows the main buttons. Repeat with the ? button on the right"
   ],
-  "sig": "4o+VkoXejkYL86Ee7GW4oxN8TCa3nsn7GbfpPhUdGy4wPMIo/KiAFUev1Ozi/SVy4WPVDVlK/iR/zn9qXIuFAQ=="
+  "sig": "rcqyaMzbIxAsX6pGZhDIkPOhT7zfdc1OJ11uFG8txU1r7ZKlaBXvxGlMHE1xUOtcKTMYe74/4xVKLXQfC+vLAA=="
 }
