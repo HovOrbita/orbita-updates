@@ -1,0 +1,11 @@
+{
+  "appId": "com.orbitatrading.app",
+  "appName": "Orbita Trading",
+  "webDir": "www",
+  "backgroundColor": "#0b0f17",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  },
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never" }
+}

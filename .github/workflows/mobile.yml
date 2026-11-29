@@ -1,0 +1,48 @@
+name: Orbita mobile app
+on:
+  push:
+    branches: [mobile-src]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm install --no-audit --no-fund
+      - run: npx cap add android
+      - name: Иконка и заставка
+        run: npx @capacitor/assets generate --android --iconBackgroundColor '#0b0f17' --iconBackgroundColorDark '#0b0f17' --splashBackgroundColor '#0b0f17' --splashBackgroundColorDark '#0b0f17'
+      - run: npx cap sync android
+      - name: Сборка APK (тестовая, без подписи магазина)
+        run: cd android && chmod +x gradlew && ./gradlew assembleDebug --no-daemon -q
+      - name: Положить APK в ветку mobile
+        run: |
+          mkdir out && cp android/app/build/outputs/apk/debug/app-debug.apk out/Orbita-Trading.apk && cd out
+          sha256sum Orbita-Trading.apk > sha256.txt
+          git init -q -b mobile
+          git add . && git -c user.name=orbita-bot -c user.email=bot@orbita.local commit -qm "APK ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" mobile
+  ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npx cap add ios
+      - run: npx @capacitor/assets generate --ios --iconBackgroundColor '#0b0f17' --splashBackgroundColor '#0b0f17' --splashBackgroundColorDark '#0b0f17'
+      - run: npx cap sync ios
+      - name: Проверочная сборка для симулятора iPhone (для телефона нужна подпись Apple — после покупки аккаунта)
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -sdk iphonesimulator -configuration Debug -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -5
+          ls build/Build/Products/Debug-iphonesimulator/
