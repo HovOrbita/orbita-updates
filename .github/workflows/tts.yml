@@ -1,7 +1,5 @@
 name: Orbita voiceover
 on:
-  push:
-    branches: [tts-src]
   workflow_dispatch:
 permissions:
   contents: write
