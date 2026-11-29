@@ -1,0 +1,24 @@
+name: Orbita voiceover (ElevenLabs)
+on:
+  workflow_dispatch:
+    inputs:
+      male: { description: 'male voice id', default: '' }
+      female: { description: 'female voice id', default: '' }
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Озвучка
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          VOICE_MALE: ${{ inputs.male }}
+          VOICE_FEMALE: ${{ inputs.female }}
+        run: python3 eleven.py
+      - name: В ветку tts-eleven
+        run: |
+          cd out && git init -q -b tts-eleven && git add . && git -c user.name=orbita-bot -c user.email=bot@orbita.local commit -qm "elevenlabs ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" tts-eleven
