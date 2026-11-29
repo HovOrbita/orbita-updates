@@ -1,0 +1,24 @@
+name: Orbita voiceover (Azure neural)
+on:
+  workflow_dispatch:
+    inputs:
+      male: { description: 'male voice', default: 'ru-RU-DmitryNeural' }
+      female: { description: 'female voice', default: 'ru-RU-SvetlanaNeural' }
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Озвучка
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+          VOICE_MALE: ${{ inputs.male }}
+          VOICE_FEMALE: ${{ inputs.female }}
+        run: python3 azure.py
+      - name: В ветку tts-azure
+        run: |
+          cd out && git init -q -b tts-azure && git add . && git -c user.name=orbita-bot -c user.email=bot@orbita.local commit -qm "azure voice ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" tts-azure
