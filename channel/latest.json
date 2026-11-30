@@ -1,12 +1,12 @@
 {
-  "build": 202611302300,
-  "label": "30.11 23:00",
+  "build": 202612010000,
+  "label": "01.12 00:00",
   "file": "orbita-update.zip",
-  "size": 316773,
-  "sha256": "deca515a56cefa3bc3e891185ec32e4042b5dd1c5a1a183cb47525d3712c7c9f",
+  "size": 324630,
+  "sha256": "422c5b8b2fcb6c4c847270a036fcc46e468f4f89a1f127866d3d34091ebe1222",
   "notes": [
-    "В поиске — разделы «Индексы», «Металлы и сырьё» и «Акции»: золото, серебро, нефть, S&P 500, Nasdaq, Tesla, Nvidia и сотни других. Можно искать по-русски: «золото», «нефть».",
-    "Search now has Indices, Metals & commodities and Stocks: gold, silver, oil, S&P 500, Nasdaq, Tesla, Nvidia and hundreds more."
+    "Новая кнопка «Лента Orbita» справа: скоро здесь трейдеры будут делиться идеями со снимком графика. Откроется вместе с аккаунтами.",
+    "New «Orbita Feed» button on the right: traders will share ideas with chart snapshots here. Opens together with accounts."
   ],
-  "sig": "xXVu/VmfoBNH6DvyJlrumLVAVP4y5FMRe77huxgXBuNhFvvMO78PHCQF4E3MxKg0vpXFa91vuRFBzAxt1ajjCA=="
+  "sig": "2Dmbi+LhZviI5FWIv0aAFGA/VSR/EiX2bQB1C2pyPnhd+o8MZqgGfY6SD404bqJAUWW2TU8iS+bTrX4mPuT6AA=="
 }
