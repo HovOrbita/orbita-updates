@@ -1,12 +1,12 @@
 {
-  "build": 202612010500,
-  "label": "01.12 05:00",
+  "build": 202612010600,
+  "label": "01.12 06:00",
   "file": "orbita-update.zip",
-  "size": 327297,
-  "sha256": "add3509e5bfbbd6f4b90920029905a6f093df722526b814952b24ba3d2232016",
+  "size": 327359,
+  "sha256": "51ad963ffd87b5a356343ca6f65f93b4fcc6c04530851b74bd829f6f91f7dad8",
   "notes": [
-    "Плавнее движение графика: шкала цены мягко подстраивается при прокрутке и зуме, после броска график катится дольше и мягче.",
-    "Smoother chart motion: the price scale adjusts softly while scrolling and zooming, and the chart glides longer after a fling."
+    "Позиции с биржи: начало сделки на графике больше не уезжает далеко назад (Gate и другие) — если история сделок не сходится, берём время открытия от биржи.",
+    "Exchange positions: the trade start on the chart no longer jumps far back (Gate and others) — if trade history doesn't add up, the exchange's open time is used."
   ],
-  "sig": "FCemrz4V5bGXhb1AMRU0ZoWwf0imqOLfz9LY0G2SwWRi1bet3KT4RkO0Y/uQ5co8sjtPUQaRCr58tS//jeY7BA=="
+  "sig": "CsKzFKV9s4Yh+HXGA0bpHvXzxE7ldV+sIS8V/MlQKzFcfKamk2ZixCGtdZ8vbnh58Cgia8NF4EkD/HiWBI9SBA=="
 }
