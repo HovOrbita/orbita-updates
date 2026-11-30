@@ -1,12 +1,12 @@
 {
-  "build": 202612010400,
-  "label": "01.12 04:00",
+  "build": 202612010500,
+  "label": "01.12 05:00",
   "file": "orbita-update.zip",
-  "size": 327117,
-  "sha256": "b5cdd8bb00f6d4a848283b592a93b0a6bbe8a17249c9b6ae6c60e19a36e76036",
+  "size": 327297,
+  "sha256": "add3509e5bfbbd6f4b90920029905a6f093df722526b814952b24ba3d2232016",
   "notes": [
-    "Карта ликвидаций в новом спокойном стиле: чистые линии, профиль справа (лонги зелёные, шорты красные), суммы крупных скоплений и итог «шорты выше / лонги ниже» цифрами.",
-    "Liquidation map in a new calm style: clean lines, right profile (longs green, shorts red), amounts of the biggest clusters and a 'shorts above / longs below' total in numbers."
+    "Плавнее движение графика: шкала цены мягко подстраивается при прокрутке и зуме, после броска график катится дольше и мягче.",
+    "Smoother chart motion: the price scale adjusts softly while scrolling and zooming, and the chart glides longer after a fling."
   ],
-  "sig": "AYTILCeQSjr1b2U+ctTlwvyaOs8Uq2PapgBt7ANNgLXS+AVDrI6TLYZmyccRxoKcwcXVu41X5g77rBXut03vAw=="
+  "sig": "FCemrz4V5bGXhb1AMRU0ZoWwf0imqOLfz9LY0G2SwWRi1bet3KT4RkO0Y/uQ5co8sjtPUQaRCr58tS//jeY7BA=="
 }
