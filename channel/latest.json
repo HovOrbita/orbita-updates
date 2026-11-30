@@ -1,12 +1,12 @@
 {
-  "build": 202612010000,
-  "label": "01.12 00:00",
+  "build": 202612010030,
+  "label": "01.12 00:30",
   "file": "orbita-update.zip",
-  "size": 324630,
-  "sha256": "422c5b8b2fcb6c4c847270a036fcc46e468f4f89a1f127866d3d34091ebe1222",
+  "size": 325243,
+  "sha256": "e94892eeab266eb840c1ded7f684fdcd85e31d8a03d164fd959c0a4da9a1e501",
   "notes": [
-    "Новая кнопка «Лента Orbita» справа: скоро здесь трейдеры будут делиться идеями со снимком графика. Откроется вместе с аккаунтами.",
-    "New «Orbita Feed» button on the right: traders will share ideas with chart snapshots here. Opens together with accounts."
+    "Лента Orbita: тариф «Полный» сможет 3 раза в месяц поставить ссылку на свой Telegram, X, YouTube, TikTok или Instagram.",
+    "Orbita Feed: Full plan users can link their Telegram, X, YouTube, TikTok or Instagram 3 times a month."
   ],
-  "sig": "2Dmbi+LhZviI5FWIv0aAFGA/VSR/EiX2bQB1C2pyPnhd+o8MZqgGfY6SD404bqJAUWW2TU8iS+bTrX4mPuT6AA=="
+  "sig": "HPon6bVlPpkaZrTzmHEBWpsBnMsZ/ZUeTLkQdX0h67hNgZwo3VlEn+hl/+KodfChwDQm6h3Kv/s3kC9StnNFAA=="
 }
