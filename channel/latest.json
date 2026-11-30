@@ -1,12 +1,12 @@
 {
-  "build": 202612010300,
-  "label": "01.12 03:00",
+  "build": 202612010400,
+  "label": "01.12 04:00",
   "file": "orbita-update.zip",
-  "size": 326295,
-  "sha256": "8293aee760de2d4b3d0e692bb637c77d0b84c2131d6e1d7fa3601e05cf09dfc2",
+  "size": 327117,
+  "sha256": "b5cdd8bb00f6d4a848283b592a93b0a6bbe8a17249c9b6ae6c60e19a36e76036",
   "notes": [
-    "AI-разметка: если шпиль стоит у самой зоны, отдельный луч не рисуется — остаётся только зона.",
-    "AI markup: if a spike sits right at a zone, no separate ray is drawn — only the zone remains."
+    "Карта ликвидаций в новом спокойном стиле: чистые линии, профиль справа (лонги зелёные, шорты красные), суммы крупных скоплений и итог «шорты выше / лонги ниже» цифрами.",
+    "Liquidation map in a new calm style: clean lines, right profile (longs green, shorts red), amounts of the biggest clusters and a 'shorts above / longs below' total in numbers."
   ],
-  "sig": "9cebl0DdkaCnMjaKVNtP3HEOTU0Xa+/7aTsRw/VP9XgncyuzwJb3CEhek3+13AflrSBBjappIChrtttaNlqGDw=="
+  "sig": "AYTILCeQSjr1b2U+ctTlwvyaOs8Uq2PapgBt7ANNgLXS+AVDrI6TLYZmyccRxoKcwcXVu41X5g77rBXut03vAw=="
 }
