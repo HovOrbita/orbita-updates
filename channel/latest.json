@@ -1,12 +1,12 @@
 {
-  "build": 202611302200,
-  "label": "30.11 22:00",
+  "build": 202611302300,
+  "label": "30.11 23:00",
   "file": "orbita-update.zip",
-  "size": 314422,
-  "sha256": "af6b1dcb456ca0ba46315826a672d084f2b26b4a42b40c9c645623549945ef54",
+  "size": 316773,
+  "sha256": "deca515a56cefa3bc3e891185ec32e4042b5dd1c5a1a183cb47525d3712c7c9f",
   "notes": [
-    "Ещё биржи для графиков: HTX (спот и фьючерсы), Bitunix, Phemex и Hyperliquid. Всего 21 рынок.",
-    "More chart exchanges: HTX (spot and futures), Bitunix, Phemex and Hyperliquid. 21 markets in total."
+    "В поиске — разделы «Индексы», «Металлы и сырьё» и «Акции»: золото, серебро, нефть, S&P 500, Nasdaq, Tesla, Nvidia и сотни других. Можно искать по-русски: «золото», «нефть».",
+    "Search now has Indices, Metals & commodities and Stocks: gold, silver, oil, S&P 500, Nasdaq, Tesla, Nvidia and hundreds more."
   ],
-  "sig": "6uwmDNzHnVvtf02PaEza+5YFTfEDMq8uLW7E8Xl7/Hd9qPqlH+812tO+o9+92EZ8igR4XhLVQEPatC5Ts0nTBg=="
+  "sig": "xXVu/VmfoBNH6DvyJlrumLVAVP4y5FMRe77huxgXBuNhFvvMO78PHCQF4E3MxKg0vpXFa91vuRFBzAxt1ajjCA=="
 }
