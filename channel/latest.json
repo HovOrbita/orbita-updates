@@ -1,12 +1,12 @@
 {
-  "build": 202611300400,
-  "label": "30.11 04:00",
+  "build": 202611301830,
+  "label": "30.11 18:30",
   "file": "orbita-update.zip",
-  "size": 307985,
-  "sha256": "dbbf60abda40899a9aef0e9fad4f80fca582f8ba080d616cbe6e1da444a31516",
+  "size": 308153,
+  "sha256": "4e74544e8f8511b78453a3a654474d293ea7687f9a1429e347ae13648d1d3110",
   "notes": [
-    "Кнопка нашего Telegram-канала (самолётик справа): новости, обновления, поддержка.",
-    "Our Telegram channel button (paper plane on the right): news, updates, support."
+    "Прибыль позиции на графике теперь совпадает с панелью «Счёт». Тейки и стопы с биржи сразу появляются во всех окнах.",
+    "Position P&L on the chart now matches the Account panel. Exchange take-profits and stops appear in all windows right away."
   ],
-  "sig": "BU4UHSXICK/FuywT9HgEpVwVhxa5CbLLnFMc1SW8X7TJ8PI79jMHALTGnWhofsW3S/6hpVj+TYWzuhEbhCb+Cw=="
+  "sig": "L2UU5mtd/JNJ/b5kM/4PfA+6j34zJarSOtuSsH/YU/lo8c50ZIQc8XypSsiIu8fqcSWo3mb9UYuIRmqdH8PcCA=="
 }
