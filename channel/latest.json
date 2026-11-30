@@ -1,12 +1,12 @@
 {
-  "build": 202611302130,
-  "label": "30.11 21:30",
+  "build": 202611302200,
+  "label": "30.11 22:00",
   "file": "orbita-update.zip",
-  "size": 312966,
-  "sha256": "fa6370746b2084cf3fd3601caa26d396b4f4af22c173a0c04aaec2da0c6a53be",
+  "size": 314422,
+  "sha256": "af6b1dcb456ca0ba46315826a672d084f2b26b4a42b40c9c645623549945ef54",
   "notes": [
-    "Новые биржи: графики OKX и MEXC фьючерсы, Bitget, BingX, KuCoin (спот и фьючерсы). Подключение позиций OKX, Bitget, BingX и MEXC.",
-    "New exchanges: OKX and MEXC futures charts, Bitget, BingX, KuCoin (spot and futures). Position sync for OKX, Bitget, BingX and MEXC."
+    "Ещё биржи для графиков: HTX (спот и фьючерсы), Bitunix, Phemex и Hyperliquid. Всего 21 рынок.",
+    "More chart exchanges: HTX (spot and futures), Bitunix, Phemex and Hyperliquid. 21 markets in total."
   ],
-  "sig": "osNL+TFm2PDb1BZSQFndg+UEvI7W0hMqxQyP+bhwrMccCDbaXTJeU69QWLfECLaA1td9k6jdaHc3uN2ACJGVDQ=="
+  "sig": "6uwmDNzHnVvtf02PaEza+5YFTfEDMq8uLW7E8Xl7/Hd9qPqlH+812tO+o9+92EZ8igR4XhLVQEPatC5Ts0nTBg=="
 }
