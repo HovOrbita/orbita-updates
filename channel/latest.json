@@ -1,12 +1,12 @@
 {
-  "build": 202612010200,
-  "label": "01.12 02:00",
+  "build": 202612010300,
+  "label": "01.12 03:00",
   "file": "orbita-update.zip",
-  "size": 326267,
-  "sha256": "7058ce1449100a4632b2e0445a15a5cb8c4b54cafede7cdba41f1f096b1e4a0a",
+  "size": 326295,
+  "sha256": "8293aee760de2d4b3d0e692bb637c77d0b84c2131d6e1d7fa3601e05cf09dfc2",
   "notes": [
-    "AI-разметка рисует как трейдер: главная трендовая линия от хая/лоя (одиночный шпиль её не ломает), шпили — отдельной горизонталью с ценой, зоны по основной массе касаний.",
-    "AI markup draws like a trader: main trendline from the high/low (a single spike wick doesn't break it), spikes as separate horizontal lines with price, zones by the main cluster of touches."
+    "AI-разметка: если шпиль стоит у самой зоны, отдельный луч не рисуется — остаётся только зона.",
+    "AI markup: if a spike sits right at a zone, no separate ray is drawn — only the zone remains."
   ],
-  "sig": "me1LVN7SKzFLh7uIJhMh3POPUU0mPWyvT3JEUX/p/4DgUhC0wbRCztgLaDS84n9pxE2g+VG969TwWOEXCdMZDw=="
+  "sig": "9cebl0DdkaCnMjaKVNtP3HEOTU0Xa+/7aTsRw/VP9XgncyuzwJb3CEhek3+13AflrSBBjappIChrtttaNlqGDw=="
 }
