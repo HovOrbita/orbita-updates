@@ -1,12 +1,12 @@
 {
-  "build": 202612010100,
-  "label": "01.12 01:00",
+  "build": 202612010200,
+  "label": "01.12 02:00",
   "file": "orbita-update.zip",
-  "size": 325456,
-  "sha256": "a04e3ef771166b30661c38565adee11ae0ce49025333e5aa54507b30e2894c26",
+  "size": 326267,
+  "sha256": "7058ce1449100a4632b2e0445a15a5cb8c4b54cafede7cdba41f1f096b1e4a0a",
   "notes": [
-    "AI-разметка точнее: трендовые линии ложатся на кончики теней и не режут свечи, больше подтверждённых линий; уровни считают отбои цены.",
-    "Sharper AI markup: trendlines sit on wick tips without cutting candles, more confirmed lines; zones count price rejections."
+    "AI-разметка рисует как трейдер: главная трендовая линия от хая/лоя (одиночный шпиль её не ломает), шпили — отдельной горизонталью с ценой, зоны по основной массе касаний.",
+    "AI markup draws like a trader: main trendline from the high/low (a single spike wick doesn't break it), spikes as separate horizontal lines with price, zones by the main cluster of touches."
   ],
-  "sig": "A5K0AnwqeYSWS4C+fMd8Of++WXNKrQ22bKwYycORLIPQi1gWWH2drLmCg7Rv/E7ghRB53nxbJhpDcgW0M61HAQ=="
+  "sig": "me1LVN7SKzFLh7uIJhMh3POPUU0mPWyvT3JEUX/p/4DgUhC0wbRCztgLaDS84n9pxE2g+VG969TwWOEXCdMZDw=="
 }
