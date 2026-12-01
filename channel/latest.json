@@ -1,12 +1,12 @@
 {
-  "build": 202612011330,
-  "label": "01.12 13:30",
+  "build": 202612011800,
+  "label": "01.12 18:00",
   "file": "orbita-update.zip",
-  "size": 331832,
-  "sha256": "e2cce12e36c63e399a57fb37635c48cb70dc6e5d0e49b92643539a9b06493efe",
+  "size": 332552,
+  "sha256": "d378ce0575537b68ff7e6fa4fe952f366164883503ae9dab22e9328737c79f67",
   "notes": [
-    "Подготовка к старту продаж: в программу встроена оплата подписки (пока выключена, включится вместе с аккаунтами).",
-    "Getting ready for launch: subscription payment is built in (off for now, turns on together with accounts)."
+    "Подготовка к старту: промокоды партнёров (при регистрации и при оплате). Пока выключено вместе с аккаунтами.",
+    "Launch prep: partner promo codes (at sign-up and at checkout). Off for now, together with accounts."
   ],
-  "sig": "YrgDFbrmJNtazOjda7LnJDF+olL4X+W9utD7GxsChnKOBd7l935hVHdNBgsm8IAKg8jyZQDCTIH1zm1m+x+FDQ=="
+  "sig": "MFU8dAGGKzUa5hqCnN0Dh9c883LrloVwp7zdl4TlK+UNUr6kRJAOACOY+RdjE5NV2gIhwJXB1DofftvJ8+ItAA=="
 }
