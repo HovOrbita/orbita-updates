@@ -1,12 +1,12 @@
 {
-  "build": 202612010600,
-  "label": "01.12 06:00",
+  "build": 202612011330,
+  "label": "01.12 13:30",
   "file": "orbita-update.zip",
-  "size": 327359,
-  "sha256": "51ad963ffd87b5a356343ca6f65f93b4fcc6c04530851b74bd829f6f91f7dad8",
+  "size": 331832,
+  "sha256": "e2cce12e36c63e399a57fb37635c48cb70dc6e5d0e49b92643539a9b06493efe",
   "notes": [
-    "Позиции с биржи: начало сделки на графике больше не уезжает далеко назад (Gate и другие) — если история сделок не сходится, берём время открытия от биржи.",
-    "Exchange positions: the trade start on the chart no longer jumps far back (Gate and others) — if trade history doesn't add up, the exchange's open time is used."
+    "Подготовка к старту продаж: в программу встроена оплата подписки (пока выключена, включится вместе с аккаунтами).",
+    "Getting ready for launch: subscription payment is built in (off for now, turns on together with accounts)."
   ],
-  "sig": "CsKzFKV9s4Yh+HXGA0bpHvXzxE7ldV+sIS8V/MlQKzFcfKamk2ZixCGtdZ8vbnh58Cgia8NF4EkD/HiWBI9SBA=="
+  "sig": "YrgDFbrmJNtazOjda7LnJDF+olL4X+W9utD7GxsChnKOBd7l935hVHdNBgsm8IAKg8jyZQDCTIH1zm1m+x+FDQ=="
 }
