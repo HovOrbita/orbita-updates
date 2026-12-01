@@ -1,12 +1,12 @@
 {
-  "build": 202612011800,
-  "label": "01.12 18:00",
+  "build": 202612011830,
+  "label": "01.12 18:30",
   "file": "orbita-update.zip",
-  "size": 332552,
-  "sha256": "d378ce0575537b68ff7e6fa4fe952f366164883503ae9dab22e9328737c79f67",
+  "size": 333418,
+  "sha256": "0f8f9df2d1cf3d6277d1b3f299ad5cd3a66c125264b8fee564599613fb661f41",
   "notes": [
-    "Подготовка к старту: промокоды партнёров (при регистрации и при оплате). Пока выключено вместе с аккаунтами.",
-    "Launch prep: partner promo codes (at sign-up and at checkout). Off for now, together with accounts."
+    "Подготовка к старту: тарифы Базовый и Премиум (включатся вместе с аккаунтами). Сейчас у всех доступно всё.",
+    "Launch prep: Basic and Premium plans (turn on together with accounts). For now everyone has everything."
   ],
-  "sig": "MFU8dAGGKzUa5hqCnN0Dh9c883LrloVwp7zdl4TlK+UNUr6kRJAOACOY+RdjE5NV2gIhwJXB1DofftvJ8+ItAA=="
+  "sig": "iSkfndSO3RnP3QCLxmrSVOYu6brPmfIEZIeLd1L5hv22xx8Wh9pFZSCJ1NQJIOZGZVcyweUTqOSkYYVz93lQDQ=="
 }
