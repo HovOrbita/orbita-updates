@@ -1,12 +1,12 @@
 {
-  "build": 202612011830,
-  "label": "01.12 18:30",
+  "build": 202612021200,
+  "label": "02.12 12:00",
   "file": "orbita-update.zip",
-  "size": 333418,
-  "sha256": "0f8f9df2d1cf3d6277d1b3f299ad5cd3a66c125264b8fee564599613fb661f41",
+  "size": 340279,
+  "sha256": "6ade56fc943f538d9529938ba39fa52f8aaee71f199a0b629d4f911b02a0d80b",
   "notes": [
-    "Подготовка к старту: тарифы Базовый и Премиум (включатся вместе с аккаунтами). Сейчас у всех доступно всё.",
-    "Launch prep: Basic and Premium plans (turn on together with accounts). For now everyone has everything."
+    "Дневник: новая вкладка «Анализ» — монеты от лучшей к худшей, лучшее и худшее время для торговли, и что вам мешает (вход сразу после убытка, слишком много сделок за день и др.) с советами",
+    "Journal: new «Analysis» tab — coins ranked best to worst, your best and worst trading hours, and what holds you back (re-entering right after a loss, too many trades a day, etc.) with tips"
   ],
-  "sig": "iSkfndSO3RnP3QCLxmrSVOYu6brPmfIEZIeLd1L5hv22xx8Wh9pFZSCJ1NQJIOZGZVcyweUTqOSkYYVz93lQDQ=="
+  "sig": "xDJfJJ9RgyyRnvxdpQqwcLkjUCxMXEuAO1Irto/X9QobJanu/Dgp1h1lb/I64gHPi1hPvXAroARVl9bNqNU9AA=="
 }
