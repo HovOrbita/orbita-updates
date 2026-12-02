@@ -1,12 +1,12 @@
 {
-  "build": 202612021200,
-  "label": "02.12 12:00",
+  "build": 202612021330,
+  "label": "02.12 13:30",
   "file": "orbita-update.zip",
-  "size": 340279,
-  "sha256": "6ade56fc943f538d9529938ba39fa52f8aaee71f199a0b629d4f911b02a0d80b",
+  "size": 341746,
+  "sha256": "7affe8ba44bb1d784234c403f33556830e15d373d713ae161828f0fd347bf212",
   "notes": [
-    "Дневник: новая вкладка «Анализ» — монеты от лучшей к худшей, лучшее и худшее время для торговли, и что вам мешает (вход сразу после убытка, слишком много сделок за день и др.) с советами",
-    "Journal: new «Analysis» tab — coins ranked best to worst, your best and worst trading hours, and what holds you back (re-entering right after a loss, too many trades a day, etc.) with tips"
+    "Дневной диапазон: на графике видно, где начинается и заканчивается день, хай и лой каждого дня и вчерашние уровни. Включается правой кнопкой по графику или в настройках графика; день — по UTC (как у бирж) или по вашему времени",
+    "Daily range: the chart shows where each day starts and ends, each day's high and low and yesterday's levels. Turn it on via right-click on the chart or in chart settings; day by UTC (like exchanges) or your local time"
   ],
-  "sig": "xDJfJJ9RgyyRnvxdpQqwcLkjUCxMXEuAO1Irto/X9QobJanu/Dgp1h1lb/I64gHPi1hPvXAroARVl9bNqNU9AA=="
+  "sig": "09usg/V91+gKJIKms2ESSpALij45tD32XFhHX+XSmIcjidMl/qrJLVc7KDXbSfBbS9ix5DV+LGwJDws8gyE5DA=="
 }
