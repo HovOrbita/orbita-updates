@@ -1,12 +1,12 @@
 {
-  "build": 202612032300,
-  "label": "03.12 23:00",
+  "build": 202612032310,
+  "label": "03.12 23:10",
   "file": "orbita-update.zip",
-  "size": 355450,
-  "sha256": "1c552775bee4694fcbf07d17b22a1d658e4d8850c2bd333bf8083da3a6ba62b0",
+  "size": 356130,
+  "sha256": "4c8f9d70562659982e14493255e353de2d6e1a42e315ac0263ac96e51947322d",
   "notes": [
-    "Крупные заявки: для каждой монеты свой порог — авто по суточному обороту (для BTC ≈ 0–25M) или вручную в настройках, отдельно для каждой монеты.",
-    "Large orders: each coin has its own threshold — auto by daily volume (BTC ≈ 0–25M) or set manually per coin in settings."
+    "Крупные заявки: свой размер можно вписать вручную (например 25M, 500K, 40 млн). Правая кнопка по кнопке слева сразу открывает настройки.",
+    "Large orders: type your own size manually (e.g. 25M, 500K). Right-click the left-toolbar button to open settings."
   ],
-  "sig": "MBI+MLwMFoqK/cd0vk0SZoE+3MoiNMOOfZqXIEjowRAJuZQXiq+R1UQ7vikWF47n6Ro8GeQuFg/yns+uzccKCw=="
+  "sig": "uG2lkMEWkWhR6q93kXOYWvXZCbNrIE6ra18F6wIW/CuO0HBtXbecbfpO9K3yyUWzpTiPTlHhC7EMuQlsmmjRBA=="
 }
