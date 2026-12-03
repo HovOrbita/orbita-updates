@@ -1,12 +1,12 @@
 {
-  "build": 202612032230,
-  "label": "03.12 22:30",
+  "build": 202612032300,
+  "label": "03.12 23:00",
   "file": "orbita-update.zip",
-  "size": 354775,
-  "sha256": "af2cf780823de782aead118704b1a7193a3794ade995f3c94ffe23c878434b44",
+  "size": 355450,
+  "sha256": "1c552775bee4694fcbf07d17b22a1d658e4d8850c2bd333bf8083da3a6ba62b0",
   "notes": [
-    "Крупные лимитные заявки на графике: новая кнопка слева показывает самые большие заявки в стаканах Binance и Bybit — размер, цена, биржа и сколько стоит.",
-    "Large limit orders on the chart: a new left-toolbar button shows the biggest orders in the Binance and Bybit order books — size, price, exchange and how long they have been standing."
+    "Крупные заявки: для каждой монеты свой порог — авто по суточному обороту (для BTC ≈ 0–25M) или вручную в настройках, отдельно для каждой монеты.",
+    "Large orders: each coin has its own threshold — auto by daily volume (BTC ≈ 0–25M) or set manually per coin in settings."
   ],
-  "sig": "Uu+xamXIdoY5RklviP3AMpycyShJ6i/iALY0iMhz50ewkKlchJ7+BXaY5Uckk1paEEZIxvWpMhSmZJ3igosHCA=="
+  "sig": "MBI+MLwMFoqK/cd0vk0SZoE+3MoiNMOOfZqXIEjowRAJuZQXiq+R1UQ7vikWF47n6Ro8GeQuFg/yns+uzccKCw=="
 }
