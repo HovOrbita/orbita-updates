@@ -1,12 +1,12 @@
 {
-  "build": 202612031830,
-  "label": "03.12 18:30",
+  "build": 202612032230,
+  "label": "03.12 22:30",
   "file": "orbita-update.zip",
-  "size": 351826,
-  "sha256": "a63d4065ce85342575c821a99ad304df8ea5b90fc417d65dc73aa76559d215a4",
+  "size": 354775,
+  "sha256": "af2cf780823de782aead118704b1a7193a3794ade995f3c94ffe23c878434b44",
   "notes": [
-    "Информация о монете: кнопка ⓘ рядом с названием монеты на графике (или правая кнопка → «Информация о монете») — что за проект, капитализация, монеты в обороте, исторические максимумы, инвесторы и раунды, ссылки",
-    "Coin info: the ⓘ button next to the coin name on the chart (or right-click → «Coin info») — what the project is, market cap, circulating supply, all-time highs, investors and funding rounds, links"
+    "Крупные лимитные заявки на графике: новая кнопка слева показывает самые большие заявки в стаканах Binance и Bybit — размер, цена, биржа и сколько стоит.",
+    "Large limit orders on the chart: a new left-toolbar button shows the biggest orders in the Binance and Bybit order books — size, price, exchange and how long they have been standing."
   ],
-  "sig": "tXKWJL2uR8Cs9T1pAh7zFDJtSjKt8zz+Z//jDEWQqLQjEO+6fDAGg5+RVcoW8katwEQn1MG1VjqO7Yi0+RfCAQ=="
+  "sig": "Uu+xamXIdoY5RklviP3AMpycyShJ6i/iALY0iMhz50ewkKlchJ7+BXaY5Uckk1paEEZIxvWpMhSmZJ3igosHCA=="
 }
