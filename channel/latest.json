@@ -1,12 +1,12 @@
 {
-  "build": 202612021330,
-  "label": "02.12 13:30",
+  "build": 202612031700,
+  "label": "03.12 17:00",
   "file": "orbita-update.zip",
-  "size": 341746,
-  "sha256": "7affe8ba44bb1d784234c403f33556830e15d373d713ae161828f0fd347bf212",
+  "size": 345336,
+  "sha256": "9222303b697778e226c187dd827c9d0160fa01781b9f9e5b5ff8aa666e190bd9",
   "notes": [
-    "Дневной диапазон: на графике видно, где начинается и заканчивается день, хай и лой каждого дня и вчерашние уровни. Включается правой кнопкой по графику или в настройках графика; день — по UTC (как у бирж) или по вашему времени",
-    "Daily range: the chart shows where each day starts and ends, each day's high and low and yesterday's levels. Turn it on via right-click on the chart or in chart settings; day by UTC (like exchanges) or your local time"
+    "Своя картинка на фоне графика: Настройки внешнего вида → «Выбрать картинку…», можно настроить яркость и размытие. Плюс подготовлено восстановление пароля для аккаунтов",
+    "Your own background image behind the chart: Appearance settings → «Choose image…», with brightness and blur. Plus password recovery prepared for accounts"
   ],
-  "sig": "09usg/V91+gKJIKms2ESSpALij45tD32XFhHX+XSmIcjidMl/qrJLVc7KDXbSfBbS9ix5DV+LGwJDws8gyE5DA=="
+  "sig": "aBPVXsR8sacT/7NfNsUA5jvMd1L6iSVQIww5ET3cHxPwZmuQcEP401X1rdMDT1vuGkKTdhn4oDVht0eySGZEBg=="
 }
