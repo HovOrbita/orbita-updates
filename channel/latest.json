@@ -1,12 +1,12 @@
 {
-  "build": 202612041440,
-  "label": "04.12 14:40",
+  "build": 202612050110,
+  "label": "05.12 01:10",
   "file": "orbita-update.zip",
-  "size": 357684,
-  "sha256": "28a9575384316da1085819f7066c61748f563b89c723e4c04b1501c76c868a8d",
+  "size": 358211,
+  "sha256": "82bba297d4dbe2e3f4995169c4ab310ee52a07a82eb2fcb9e258e8659d801806",
   "notes": [
-    "Мои позиции: тейк и стоп, которые вы ставите сразу вместе с лимиткой на вход (Binance, Bybit), теперь видны на графике ещё до исполнения лимитки. В окне подписки — смена пароля.",
-    "My positions: take-profit and stop-loss set together with a limit entry (Binance, Bybit) now show on the chart before the order fills. Password change in the subscription window."
+    "Защита от лимитов бирж: если биржа просит притормозить, Orbita делает паузу и не рискует временной блокировкой. Стакан для крупных заявок пропускается, когда запросов уже много.",
+    "Exchange rate-limit protection: if an exchange asks to slow down, Orbita pauses instead of risking a temporary ban. The order book for large orders is skipped when the request budget is nearly used."
   ],
-  "sig": "qAZPPpsD2AgxyjWV0Y6zk11AVZV2fLksVUg8j0qK/2qDF1Q10dFuUJBrs0xvcO3/OG7UioYeg65nMVdLe48pBg=="
+  "sig": "CRVaWVEhPSZeSEUnv4i2wyakeVFmhU8Spj8R9pWNHjw6poJPHkRbGoIPTr7YPMUxBjNiAMu0x5pNhbu9uQEpAw=="
 }
