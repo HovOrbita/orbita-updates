@@ -1,12 +1,12 @@
 {
-  "build": 202612032310,
-  "label": "03.12 23:10",
+  "build": 202612041440,
+  "label": "04.12 14:40",
   "file": "orbita-update.zip",
-  "size": 356130,
-  "sha256": "4c8f9d70562659982e14493255e353de2d6e1a42e315ac0263ac96e51947322d",
+  "size": 357684,
+  "sha256": "28a9575384316da1085819f7066c61748f563b89c723e4c04b1501c76c868a8d",
   "notes": [
-    "Крупные заявки: свой размер можно вписать вручную (например 25M, 500K, 40 млн). Правая кнопка по кнопке слева сразу открывает настройки.",
-    "Large orders: type your own size manually (e.g. 25M, 500K). Right-click the left-toolbar button to open settings."
+    "Мои позиции: тейк и стоп, которые вы ставите сразу вместе с лимиткой на вход (Binance, Bybit), теперь видны на графике ещё до исполнения лимитки. В окне подписки — смена пароля.",
+    "My positions: take-profit and stop-loss set together with a limit entry (Binance, Bybit) now show on the chart before the order fills. Password change in the subscription window."
   ],
-  "sig": "uG2lkMEWkWhR6q93kXOYWvXZCbNrIE6ra18F6wIW/CuO0HBtXbecbfpO9K3yyUWzpTiPTlHhC7EMuQlsmmjRBA=="
+  "sig": "qAZPPpsD2AgxyjWV0Y6zk11AVZV2fLksVUg8j0qK/2qDF1Q10dFuUJBrs0xvcO3/OG7UioYeg65nMVdLe48pBg=="
 }
