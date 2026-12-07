@@ -1,12 +1,12 @@
 {
-  "build": 202612080220,
-  "label": "08.12 02:20",
-  "file": "orbita-update-202612080220.zip",
-  "size": 453984,
-  "sha256": "0eaa82958a03802ebd20fee694e014d1307d9bff47fec7f75870843532b88645",
+  "build": 202612080230,
+  "label": "08.12 02:30",
+  "file": "orbita-update-202612080230.zip",
+  "size": 454046,
+  "sha256": "5ec3be0c7c2679154bc437cd150fb31a8373a71a49b2ea878d08208f0848fbda",
   "notes": [
-    "Исправлено: при «цене по центру» шкала графика дёргалась, когда цена касалась хая или лоя видимых свечей. Теперь график двигается плавно.",
-    "Fixed: with «price centered» the chart scale jumped when the price touched the high or low of visible candles. The chart now moves smoothly."
+    "Плавный масштаб: шкала цены больше не прыгает между тиками — подстраивается мягко, без рывков. При «цене по центру» масштаб не «дышит», когда крайняя свеча то попадает в экран, то нет.",
+    "Smooth scale: the price axis no longer jumps between ticks — it adjusts softly. With «price centered» the scale no longer «breathes» when the edge candle moves in and out of view."
   ],
-  "sig": "jNQ4qSoYTcmajX54J4EIx5x7LiyRVw9xBbmqdWlSL+f98On5SI5totq7Aunel7fQbdz4qk0BTEJYZwhAJk8YAQ=="
+  "sig": "dT6EV4GtyJyBGdxbVrENsmunuehHld7GvTfAZqNvUnngo5S+X3xDSCUNQbmv1fIKdC2F0qZokkkGAn47UcCjAg=="
 }
