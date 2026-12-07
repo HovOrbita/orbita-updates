@@ -1,12 +1,12 @@
 {
-  "build": 202612080230,
-  "label": "08.12 02:30",
-  "file": "orbita-update-202612080230.zip",
-  "size": 454046,
-  "sha256": "5ec3be0c7c2679154bc437cd150fb31a8373a71a49b2ea878d08208f0848fbda",
+  "build": 202612080245,
+  "label": "08.12 02:45",
+  "file": "orbita-update-202612080245.zip",
+  "size": 454097,
+  "sha256": "c0e3cecb42400ab3aebd6ae68bd79688e9f3bd0e7fec489ea775a0517d7a5edc",
   "notes": [
-    "Плавный масштаб: шкала цены больше не прыгает между тиками — подстраивается мягко, без рывков. При «цене по центру» масштаб не «дышит», когда крайняя свеча то попадает в экран, то нет.",
-    "Smooth scale: the price axis no longer jumps between ticks — it adjusts softly. With «price centered» the scale no longer «breathes» when the edge candle moves in and out of view."
+    "Плавнее движение графика: когда тянете график мышкой или крутите колесо, соседние графики больше не перерисовываются на каждом кадре — на ноутбуке движение заметно плавнее (до 60 кадров в секунду при 6 графиках).",
+    "Smoother chart movement: while you drag a chart or use the mouse wheel, the other charts are no longer redrawn every frame — much smoother on laptops (up to 60 fps with 6 charts)."
   ],
-  "sig": "dT6EV4GtyJyBGdxbVrENsmunuehHld7GvTfAZqNvUnngo5S+X3xDSCUNQbmv1fIKdC2F0qZokkkGAn47UcCjAg=="
+  "sig": "0sEFKtoBRkD46Dnq/Zu9PhNUlii4WyCK65zSFzpSBd6YZqEaL3dDDi9yWZypDI86nxSoUYPjfPFLW/7bmWmXAA=="
 }
