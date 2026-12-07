@@ -1,12 +1,12 @@
 {
-  "build": 202612080140,
-  "label": "08.12 01:40",
-  "file": "orbita-update-202612080140.zip",
-  "size": 452805,
-  "sha256": "7b71b8bd2805738f277f4e39156b159ca44fbb8bc1c07d1bc613cfa532d7602e",
+  "build": 202612080150,
+  "label": "08.12 01:50",
+  "file": "orbita-update-202612080150.zip",
+  "size": 453586,
+  "sha256": "e87c2de252560a684fbfa2ddc9c221a5fa5c0645f67c41d20f8acd4d3b4e7e23",
   "notes": [
-    "❄️ Новогодний снег при запуске Orbita — несколько секунд, потом можно работать (до 14 января; выключается в настройках графика).",
-    "❄️ New Year snow when Orbita starts — a few seconds, then you can work (until January 14; can be turned off in chart settings)."
+    "🎅 Новогодняя заставка при запуске: шапка на планете Orbita, снег и поздравление (до 14 января).",
+    "🎅 New Year splash screen on startup: a hat on the Orbita planet, snow and greetings (until January 14)."
   ],
-  "sig": "WcXw3atD//iM+5qjHbSaQZAI9BEHjT2Pd/xmRger77ye/jJK/U/DhN+P032C6XT7pBHdmd+EFoSyUXMY3fF5AA=="
+  "sig": "+jjh9Nz32ryPzQD6V4mQjdRmHfpBexNSAK48zlqCf3opDPZmv+iK2bzsfl6qHwphtPrsTo2dKMy51QRkS3eKAA=="
 }
