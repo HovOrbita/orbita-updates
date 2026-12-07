@@ -1,12 +1,12 @@
 {
-  "build": 202612050110,
-  "label": "05.12 01:10",
+  "build": 202612080100,
+  "label": "08.12 01:00",
   "file": "orbita-update.zip",
-  "size": 358211,
-  "sha256": "82bba297d4dbe2e3f4995169c4ab310ee52a07a82eb2fcb9e258e8659d801806",
+  "size": 359344,
+  "sha256": "2ed237c5e33a3277da3aa568d38f828c32480b5c2de931d3b20bf9c1923398aa",
   "notes": [
-    "Защита от лимитов бирж: если биржа просит притормозить, Orbita делает паузу и не рискует временной блокировкой. Стакан для крупных заявок пропускается, когда запросов уже много.",
-    "Exchange rate-limit protection: if an exchange asks to slow down, Orbita pauses instead of risking a temporary ban. The order book for large orders is skipped when the request budget is nearly used."
+    "Новая тема «Orbita Pro» — спокойнее для глаз: мягкие цвета свечей, меньше рамок и линий, ниже объём, читаемая легенда. Настройки графика → Оформление. Перекрестие на соседних графиках теперь тонкое и без лишних меток времени.",
+    "New «Orbita Pro» theme — easier on the eyes: softer candles, fewer borders and lines, lower volume, readable legend. Chart settings → Appearance. The synced crosshair on other charts is now a thin line without extra time labels."
   ],
-  "sig": "CRVaWVEhPSZeSEUnv4i2wyakeVFmhU8Spj8R9pWNHjw6poJPHkRbGoIPTr7YPMUxBjNiAMu0x5pNhbu9uQEpAw=="
+  "sig": "4I6aen8vbyMAuVLz1p9P4kSK/1Hn8eO9UiNM2880hn2G7XsAc2SpbGrnktWPtZCT+Ly+Cmt1d1WrXEBfZGN8DQ=="
 }
