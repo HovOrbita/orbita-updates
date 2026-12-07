@@ -1,12 +1,12 @@
 {
-  "build": 202612080150,
-  "label": "08.12 01:50",
-  "file": "orbita-update-202612080150.zip",
-  "size": 453586,
-  "sha256": "e87c2de252560a684fbfa2ddc9c221a5fa5c0645f67c41d20f8acd4d3b4e7e23",
+  "build": 202612080210,
+  "label": "08.12 02:10",
+  "file": "orbita-update-202612080210.zip",
+  "size": 453983,
+  "sha256": "2228e955bc75c8dc9a3d0bbe7a542b785a9418e11c7cef4aebdf21e258834a87",
   "notes": [
-    "🎅 Новогодняя заставка при запуске: шапка на планете Orbita, снег и поздравление (до 14 января).",
-    "🎅 New Year splash screen on startup: a hat on the Orbita planet, snow and greetings (until January 14)."
+    "Чистые графики: цифры (O/H/L/C, объём, индикаторы) показываются только на выбранном графике — кликните по графику, и они появятся. Остальные графики — только свечи и ваши рисунки. Выключается в настройках графика.",
+    "Clean charts: numbers (O/H/L/C, volume, indicators) show only on the selected chart — click a chart to see them. Other charts show only candles and your drawings. Can be turned off in chart settings."
   ],
-  "sig": "+jjh9Nz32ryPzQD6V4mQjdRmHfpBexNSAK48zlqCf3opDPZmv+iK2bzsfl6qHwphtPrsTo2dKMy51QRkS3eKAA=="
+  "sig": "fl+WZ5iZ52ST2FxuodBgU7CwUtV+06FMAaMAlqtPEAh1D03lZqeNwTQzJRB7ADYyrKJF7axf1KwGrqItquubCg=="
 }
