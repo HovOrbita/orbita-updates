@@ -1,12 +1,12 @@
 {
-  "build": 202612080110,
-  "label": "08.12 01:10",
-  "file": "orbita-update-202612080110.zip",
-  "size": 359485,
-  "sha256": "422b49dd61ec26f9331c32c7be3e5ad273b6ac26f82bef67a5f7b3a74f371ae2",
+  "build": 202612080120,
+  "label": "08.12 01:20",
+  "file": "orbita-update-202612080120.zip",
+  "size": 359783,
+  "sha256": "37c97ced6541ee3adf33b346e99d6a9bfac3d08e834c20546e0cb2323c232e89",
   "notes": [
-    "Главный экран аккуратнее: графики разделены воздухом, мягкие скруглённые рамки, у активного графика лёгкая подсветка, легенда читается поверх свечей, значки у индикаторов — при наведении. Цвета не менялись.",
-    "Cleaner main screen: more space between charts, soft rounded frames, subtle highlight on the active chart, legend readable over candles, indicator icons on hover. Colors unchanged."
+    "Текущая цена — по центру графика: автомасштаб держит цену посередине по высоте (выключается в настройках графика). Обновления теперь всегда скачиваются свежими — без ошибки «файл не совпадает с подписанным».",
+    "Current price centered on the chart: auto scale keeps the price in the vertical middle (can be turned off in chart settings). Updates now always download fresh — no more «file does not match the signature» error."
   ],
-  "sig": "/MUK6CqDvzXEX/dBo+4WmljoTRDyGJLgzjytdtebO8cD3D4iX0XRQHkD68L5Epwnzk+yFlNs8lyg3zNyQ3OkBQ=="
+  "sig": "bddeM1EkYglag6IHmWlmRSxi+tJEL65Jtquq1FlsRQY9ivr/VY08XrBwB+g+IH8Wh7nkDLU/LckH6xnwMijxDw=="
 }
