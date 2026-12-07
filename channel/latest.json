@@ -1,12 +1,12 @@
 {
-  "build": 202612080130,
-  "label": "08.12 01:30",
-  "file": "orbita-update-202612080130.zip",
-  "size": 451828,
-  "sha256": "04e74b73bf5cce9e6f20f851c0aff2a211fab049cc283f7e6b3a9db8d6f7dfe4",
+  "build": 202612080140,
+  "label": "08.12 01:40",
+  "file": "orbita-update-202612080140.zip",
+  "size": 452805,
+  "sha256": "7b71b8bd2805738f277f4e39156b159ca44fbb8bc1c07d1bc613cfa532d7602e",
   "notes": [
-    "С Новым годом! 🎄 Новогодняя иконка Orbita — на окне, панели задач и ярлыках (до 14 января, потом вернётся обычная).",
-    "Happy New Year! 🎄 Festive Orbita icon on the window, taskbar and shortcuts (until January 14, then the usual one returns)."
+    "❄️ Новогодний снег при запуске Orbita — несколько секунд, потом можно работать (до 14 января; выключается в настройках графика).",
+    "❄️ New Year snow when Orbita starts — a few seconds, then you can work (until January 14; can be turned off in chart settings)."
   ],
-  "sig": "cJ6Lt8hkDH4+SjZMCuCD+tgEx+e8Gc6zj1WFqwh9MgbAguo0XxQ40BQqJ4Q3vztHbeouVSgZLBbl02RNjl8XDQ=="
+  "sig": "WcXw3atD//iM+5qjHbSaQZAI9BEHjT2Pd/xmRger77ye/jJK/U/DhN+P032C6XT7pBHdmd+EFoSyUXMY3fF5AA=="
 }
