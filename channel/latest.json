@@ -1,12 +1,12 @@
 {
-  "build": 202612080100,
-  "label": "08.12 01:00",
-  "file": "orbita-update-202612080100.zip",
-  "size": 359344,
-  "sha256": "2ed237c5e33a3277da3aa568d38f828c32480b5c2de931d3b20bf9c1923398aa",
+  "build": 202612080110,
+  "label": "08.12 01:10",
+  "file": "orbita-update-202612080110.zip",
+  "size": 359485,
+  "sha256": "422b49dd61ec26f9331c32c7be3e5ad273b6ac26f82bef67a5f7b3a74f371ae2",
   "notes": [
-    "Новая тема «Orbita Pro» — спокойнее для глаз: мягкие цвета свечей, меньше рамок и линий, ниже объём, читаемая легенда. Настройки графика → Оформление. Перекрестие на соседних графиках теперь тонкое и без лишних меток времени.",
-    "New «Orbita Pro» theme — easier on the eyes: softer candles, fewer borders and lines, lower volume, readable legend. Chart settings → Appearance. The synced crosshair on other charts is now a thin line without extra time labels."
+    "Главный экран аккуратнее: графики разделены воздухом, мягкие скруглённые рамки, у активного графика лёгкая подсветка, легенда читается поверх свечей, значки у индикаторов — при наведении. Цвета не менялись.",
+    "Cleaner main screen: more space between charts, soft rounded frames, subtle highlight on the active chart, legend readable over candles, indicator icons on hover. Colors unchanged."
   ],
-  "sig": "4I6aen8vbyMAuVLz1p9P4kSK/1Hn8eO9UiNM2880hn2G7XsAc2SpbGrnktWPtZCT+Ly+Cmt1d1WrXEBfZGN8DQ=="
+  "sig": "/MUK6CqDvzXEX/dBo+4WmljoTRDyGJLgzjytdtebO8cD3D4iX0XRQHkD68L5Epwnzk+yFlNs8lyg3zNyQ3OkBQ=="
 }
