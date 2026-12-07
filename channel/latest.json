@@ -1,12 +1,12 @@
 {
-  "build": 202612080120,
-  "label": "08.12 01:20",
-  "file": "orbita-update-202612080120.zip",
-  "size": 359783,
-  "sha256": "37c97ced6541ee3adf33b346e99d6a9bfac3d08e834c20546e0cb2323c232e89",
+  "build": 202612080130,
+  "label": "08.12 01:30",
+  "file": "orbita-update-202612080130.zip",
+  "size": 451828,
+  "sha256": "04e74b73bf5cce9e6f20f851c0aff2a211fab049cc283f7e6b3a9db8d6f7dfe4",
   "notes": [
-    "Текущая цена — по центру графика: автомасштаб держит цену посередине по высоте (выключается в настройках графика). Обновления теперь всегда скачиваются свежими — без ошибки «файл не совпадает с подписанным».",
-    "Current price centered on the chart: auto scale keeps the price in the vertical middle (can be turned off in chart settings). Updates now always download fresh — no more «file does not match the signature» error."
+    "С Новым годом! 🎄 Новогодняя иконка Orbita — на окне, панели задач и ярлыках (до 14 января, потом вернётся обычная).",
+    "Happy New Year! 🎄 Festive Orbita icon on the window, taskbar and shortcuts (until January 14, then the usual one returns)."
   ],
-  "sig": "bddeM1EkYglag6IHmWlmRSxi+tJEL65Jtquq1FlsRQY9ivr/VY08XrBwB+g+IH8Wh7nkDLU/LckH6xnwMijxDw=="
+  "sig": "cJ6Lt8hkDH4+SjZMCuCD+tgEx+e8Gc6zj1WFqwh9MgbAguo0XxQ40BQqJ4Q3vztHbeouVSgZLBbl02RNjl8XDQ=="
 }
