@@ -1,12 +1,12 @@
 {
-  "build": 202612080245,
-  "label": "08.12 02:45",
-  "file": "orbita-update-202612080245.zip",
-  "size": 454097,
-  "sha256": "c0e3cecb42400ab3aebd6ae68bd79688e9f3bd0e7fec489ea775a0517d7a5edc",
+  "build": 202612101330,
+  "label": "10.12 13:30",
+  "file": "orbita-update-202612101330.zip",
+  "size": 456482,
+  "sha256": "97d3528816dc2119ee00aea1a3791349083b78a677e736c7b30acbb38aaf3a1f",
   "notes": [
-    "Плавнее движение графика: когда тянете график мышкой или крутите колесо, соседние графики больше не перерисовываются на каждом кадре — на ноутбуке движение заметно плавнее (до 60 кадров в секунду при 6 графиках).",
-    "Smoother chart movement: while you drag a chart or use the mouse wheel, the other charts are no longer redrawn every frame — much smoother on laptops (up to 60 fps with 6 charts)."
+    "Новая кнопка «V» слева — объём на 3 крупных биржах (Binance, Bybit, OKX): растёт, на месте или падает, за 1 ч, 4 ч и сутки, с подсказкой, что это значит для цены. Работает только когда включена.",
+    "New «V» button on the left — volume on 3 major exchanges (Binance, Bybit, OKX): rising, flat or falling over 1h, 4h and 24h, with a hint on what it means for price. Works only when turned on."
   ],
-  "sig": "0sEFKtoBRkD46Dnq/Zu9PhNUlii4WyCK65zSFzpSBd6YZqEaL3dDDi9yWZypDI86nxSoUYPjfPFLW/7bmWmXAA=="
+  "sig": "I2adl0VcdBQXWvhmrEZOPeP7g0EDL+Q88rMUWR28O083hyoLFyiHB91xAbdfKiXjuQPv2SjuBK9ujkZQUcJfAw=="
 }
