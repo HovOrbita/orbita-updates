@@ -1,12 +1,12 @@
 {
-  "build": 202612101330,
-  "label": "10.12 13:30",
-  "file": "orbita-update-202612101330.zip",
-  "size": 456482,
-  "sha256": "97d3528816dc2119ee00aea1a3791349083b78a677e736c7b30acbb38aaf3a1f",
+  "build": 202612111610,
+  "label": "11.12 16:10",
+  "file": "orbita-update-202612111610.zip",
+  "size": 457744,
+  "sha256": "cc5e7a2694e9d1c5b3e3f5db967ae3ad529038265d2b64eea5dfab6d16287c28",
   "notes": [
-    "Новая кнопка «V» слева — объём на 3 крупных биржах (Binance, Bybit, OKX): растёт, на месте или падает, за 1 ч, 4 ч и сутки, с подсказкой, что это значит для цены. Работает только когда включена.",
-    "New «V» button on the left — volume on 3 major exchanges (Binance, Bybit, OKX): rising, flat or falling over 1h, 4h and 24h, with a hint on what it means for price. Works only when turned on."
+    "Поиск по своему списку наблюдения: начните печатать название монеты (или Ctrl+F) — список сразу покажет только её. Enter — открыть график.",
+    "Search in your watchlist: start typing a coin name (or Ctrl+F) — the list shows only matches. Enter opens the chart."
   ],
-  "sig": "I2adl0VcdBQXWvhmrEZOPeP7g0EDL+Q88rMUWR28O083hyoLFyiHB91xAbdfKiXjuQPv2SjuBK9ujkZQUcJfAw=="
+  "sig": "kC/5nxAW4zchPVcgbaFGgWKS1ecLHLyc5+R8C71lWzhEZkMFNelpRBijBKAWXQ11z/bVCOPDSFYhdLLAWhuzBg=="
 }
