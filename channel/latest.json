@@ -1,12 +1,13 @@
 {
-  "build": 202612122115,
-  "label": "12.12 21:15",
-  "file": "orbita-update-202612122115.zip",
-  "size": 455126,
-  "sha256": "5623b5f26d667ace5e0df243c897c1fb244bc5163a9ab8afabef229c9d2c5a8f",
+  "build": 202612122135,
+  "label": "12.12 21:35",
+  "file": "orbita-update-202612122135.zip",
+  "size": 455476,
+  "sha256": "f898c351f2ad479ed2a6ed1ae3ffbdd8a9f3211b26a906bf9f1f60545c1e6eb1",
   "notes": [
-    "Голосовой ассистент: «Орбита, сколько я сегодня в плюсе?» — ответит, в плюсе вы сегодня или в минусе и на сколько (закрытые сделки + открытые позиции). Работают и «сколько я сегодня заработал», «итог дня», «как прошёл день».",
-    "Voice assistant: \"Orbit, how much am I up today?\" — tells you whether you are up or down today and by how much (closed trades + open positions)."
+    "Сделки с биржи на графике: в рамке позиции теперь первоначальный стоп, вход и цена закрытия. Перенесённый стоп — тонкая красная пунктирная линия, чтобы на скриншоте его не путали со входом.",
+    "Голосовой ассистент: «Орбита, сколько я сегодня в плюсе?» — итог дня (закрытые сделки + открытые позиции).",
+    "Exchange trades on the chart: the position box shows the original stop, entry and close price; a moved stop is a thin red dashed line."
   ],
-  "sig": "op2GrqV94DTqQC1mlJcBgakBk9PHUyCkHmaJE6mCq93p32O2b/QFl8KI7v6VQmkg9XIJ2Ma053e0VzDDqRMjCQ=="
+  "sig": "IIRQSe2hpmVj4ly3ny9Y98MRtmnW4TB13fmggh6gg5RRMimKltydK+yheXgpkMR4WWXPj7dpXHhqOlihMSofDg=="
 }
