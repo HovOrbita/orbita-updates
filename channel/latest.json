@@ -1,12 +1,12 @@
 {
-  "build": 202612111610,
-  "label": "11.12 16:10",
-  "file": "orbita-update-202612111610.zip",
-  "size": 457744,
-  "sha256": "cc5e7a2694e9d1c5b3e3f5db967ae3ad529038265d2b64eea5dfab6d16287c28",
+  "build": 202612122115,
+  "label": "12.12 21:15",
+  "file": "orbita-update-202612122115.zip",
+  "size": 455126,
+  "sha256": "5623b5f26d667ace5e0df243c897c1fb244bc5163a9ab8afabef229c9d2c5a8f",
   "notes": [
-    "Поиск по своему списку наблюдения: начните печатать название монеты (или Ctrl+F) — список сразу покажет только её. Enter — открыть график.",
-    "Search in your watchlist: start typing a coin name (or Ctrl+F) — the list shows only matches. Enter opens the chart."
+    "Голосовой ассистент: «Орбита, сколько я сегодня в плюсе?» — ответит, в плюсе вы сегодня или в минусе и на сколько (закрытые сделки + открытые позиции). Работают и «сколько я сегодня заработал», «итог дня», «как прошёл день».",
+    "Voice assistant: \"Orbit, how much am I up today?\" — tells you whether you are up or down today and by how much (closed trades + open positions)."
   ],
-  "sig": "kC/5nxAW4zchPVcgbaFGgWKS1ecLHLyc5+R8C71lWzhEZkMFNelpRBijBKAWXQ11z/bVCOPDSFYhdLLAWhuzBg=="
+  "sig": "op2GrqV94DTqQC1mlJcBgakBk9PHUyCkHmaJE6mCq93p32O2b/QFl8KI7v6VQmkg9XIJ2Ma053e0VzDDqRMjCQ=="
 }
