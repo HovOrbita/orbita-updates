@@ -1,13 +1,13 @@
 {
-  "build": 202612122135,
-  "label": "12.12 21:35",
-  "file": "orbita-update-202612122135.zip",
-  "size": 455476,
-  "sha256": "f898c351f2ad479ed2a6ed1ae3ffbdd8a9f3211b26a906bf9f1f60545c1e6eb1",
+  "build": 202612122150,
+  "label": "12.12 21:50",
+  "file": "orbita-update-202612122150.zip",
+  "size": 456249,
+  "sha256": "b748c6908bce67accc23f5d248cb0073da5bf2cd76dae2cb96c300835c6d4800",
   "notes": [
-    "Сделки с биржи на графике: в рамке позиции теперь первоначальный стоп, вход и цена закрытия. Перенесённый стоп — тонкая красная пунктирная линия, чтобы на скриншоте его не путали со входом.",
-    "Голосовой ассистент: «Орбита, сколько я сегодня в плюсе?» — итог дня (закрытые сделки + открытые позиции).",
-    "Exchange trades on the chart: the position box shows the original stop, entry and close price; a moved stop is a thin red dashed line."
+    "Сделки с биржи на графике: в рамке — первоначальный стоп (программа берёт его из истории стоп-ордеров биржи, в том числе для уже закрытых сделок за 30 дней), вход и цена закрытия. Перенесённый стоп — тонкий красный пунктир.",
+    "Голосовой ассистент: «Орбита, сколько я сегодня в плюсе?» — итог дня.",
+    "Exchange trades on the chart: the box shows the original stop (taken from the exchange's stop-order history), entry and close; a moved stop is a thin red dashed line."
   ],
-  "sig": "IIRQSe2hpmVj4ly3ny9Y98MRtmnW4TB13fmggh6gg5RRMimKltydK+yheXgpkMR4WWXPj7dpXHhqOlihMSofDg=="
+  "sig": "x6xBugkGwRguDRcfRrETwA9dtHq+Sgq3DXWuyYzJEj4mPL48qUksq6Se7tY3Ee5JJSv4xE7H/Tfmg0orVodvCg=="
 }
