@@ -1,13 +1,13 @@
 {
-  "build": 202612122150,
-  "label": "12.12 21:50",
-  "file": "orbita-update-202612122150.zip",
-  "size": 456249,
-  "sha256": "b748c6908bce67accc23f5d248cb0073da5bf2cd76dae2cb96c300835c6d4800",
+  "build": 202612130145,
+  "label": "13.12 01:45",
+  "file": "orbita-update-202612130145.zip",
+  "size": 460527,
+  "sha256": "b26c7b5a55a0aacde3d98a17d353939bb1b357950da713c96c9cdcb3b130d9b9",
   "notes": [
-    "Сделки с биржи на графике: в рамке — первоначальный стоп (программа берёт его из истории стоп-ордеров биржи, в том числе для уже закрытых сделок за 30 дней), вход и цена закрытия. Перенесённый стоп — тонкий красный пунктир.",
-    "Голосовой ассистент: «Орбита, сколько я сегодня в плюсе?» — итог дня.",
-    "Exchange trades on the chart: the box shows the original stop (taken from the exchange's stop-order history), entry and close; a moved stop is a thin red dashed line."
+    "Новое: кнопка «Киты» слева (значок кита) — крупные открытые позиции по монете на Hyperliquid: лонг или шорт, размер, вход, плечо, прибыль и ликвидация. Вверху — сколько денег китов в лонгах и в шортах. Клик по строке — вход и ликвидация на графике.",
+    "Первоначальный стоп сделок берётся из истории стоп-ордеров биржи.",
+    "New: «Whales» button on the left — large open positions for the coin on Hyperliquid: side, size, entry, leverage, PnL and liquidation. Click a row to see entry and liquidation on the chart."
   ],
-  "sig": "x6xBugkGwRguDRcfRrETwA9dtHq+Sgq3DXWuyYzJEj4mPL48qUksq6Se7tY3Ee5JJSv4xE7H/Tfmg0orVodvCg=="
+  "sig": "e5K7EjcKKq7SwyfZTixIRCSW6XT2Vpw711XcGZ6+om3H1uOnAAxKuR5OV2gKpYlxnBhtmC/I92qWVAkxkP4+AA=="
 }
