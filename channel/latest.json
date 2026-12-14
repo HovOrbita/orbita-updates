@@ -1,13 +1,13 @@
 {
-  "build": 202612141950,
-  "label": "14.12 19:50",
-  "file": "orbita-update-202612141950.zip",
-  "size": 462702,
-  "sha256": "1dcb0238bbcd4802ee2b15aa001fcb256b66d217266b12dabeac27918c76eb8d",
+  "build": 202612142015,
+  "label": "14.12 20:15",
+  "file": "orbita-update-202612142015.zip",
+  "size": 464483,
+  "sha256": "359941a19a890c2187343f981caac8826e94935a0313639584f66bf8e171b348",
   "notes": [
-    "Новое: кнопка «Δ» слева — CVD: кто давит, рыночные покупатели или продавцы. Спот и фьючерсы Binance отдельно за 1ч / 4ч / 24ч, две линии накопленной дельты за сутки и подсказка простыми словами: «спот покупает, фьючерсы продают», «рост на плече» и т.д.",
-    "Киты, позиции с первоначальным стопом, итог дня голосом.",
-    "New: «Δ» button — CVD: who is pushing, market buyers or sellers. Binance spot and futures separately for 1h / 4h / 24h with a plain-language hint."
+    "Новое: правая кнопка мыши на графике → «Мои сделки». На графике стрелками видно, где вы входили и выходили за последние 30 дней (Bybit, Binance, Gate): лонг — зелёная стрелка вверх, шорт — красная вниз, выход — с прибылью или убытком, вход и выход соединены пунктиром.",
+    "CVD — кнопка «Δ».",
+    "New: right-click → «My trades» shows your entries and exits on the chart with arrows (last 30 days, Bybit/Binance/Gate)."
   ],
-  "sig": "s8KrmWTNWBPPdFB39ZLzGlndwo31At2ZzAbvoVHaI5+ERNIzXYMOU4kAYotiTALesy5SALBWiRCbQOnocXdDCw=="
+  "sig": "Bx3gje+okm3mnfmxksutHfN2ffDUJDSBhIvnD6QDsDbRusrXRcdrJZRcB1PZMLKZ1gqk9zITwQyZxCWaONCgAA=="
 }
