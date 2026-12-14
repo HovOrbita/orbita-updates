@@ -1,13 +1,13 @@
 {
-  "build": 202612142030,
-  "label": "14.12 20:30",
-  "file": "orbita-update-202612142030.zip",
-  "size": 464722,
-  "sha256": "45df457d1bce67e78d6563a98efb9c8374480434569278ac4f4c553e55ec1a99",
+  "build": 202612142040,
+  "label": "14.12 20:40",
+  "file": "orbita-update-202612142040.zip",
+  "size": 464673,
+  "sha256": "253ff5dca284ad8fa8a9bd56e6294ed7d696152a984bf5771539440f6a0cdb56",
   "notes": [
-    "На карточках ОИ, объёма, CVD, фандинга, китов и на карте ликвидаций теперь есть пометка «Не финансовый совет».",
-    "Мои сделки — правая кнопка мыши на графике.",
-    "Data cards and the liquidation map now show a «Not financial advice» note."
+    "Меню правой кнопки мыши на графике снова короткое: CVD и Киты убраны оттуда (они остались кнопками на панели слева). В меню добавлено «Мои сделки».",
+    "Пометка «Не финансовый совет» на карточках данных.",
+    "Right-click menu cleaned up: CVD and Whales removed (still on the left toolbar); «My trades» added."
   ],
-  "sig": "0C7DNLMwzvO09UKveSKusf2GFB4qt00SdzOmCOd4E/PKpINLpMErX6V4eKajmP8vBL9SwjxCSryI27HtVUWgCg=="
+  "sig": "J7zOWu21rjbSxoGfDj+PNr5AhJEN26AOVEoCHR/WG1P15G08Ycdt+5ZczoZ8OxvyI0QUXiap1Mj7sBdUY+CTBg=="
 }
