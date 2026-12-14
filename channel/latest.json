@@ -1,13 +1,13 @@
 {
-  "build": 202612142050,
-  "label": "14.12 20:50",
-  "file": "orbita-update-202612142050.zip",
-  "size": 464649,
-  "sha256": "fcee30c73a7a2f1e9986fe20cdb40e1822baaed0d25e84c032f31404bd9b91ab",
+  "build": 202612142135,
+  "label": "14.12 21:35",
+  "file": "orbita-update-202612142135.zip",
+  "size": 464775,
+  "sha256": "c2c03b8eb10868906d4905e8ac736fc3a66f034a8d897aafd8666479c02a238d",
   "notes": [
-    "Меню правой кнопки мыши на графике стало короче: убраны CVD, Киты и Крупные заявки (они остались кнопками на панели слева). В меню добавлено «Мои сделки».",
-    "Пометка «Не финансовый совет» на карточках данных.",
-    "Right-click menu cleaned up: CVD, Whales and Order walls removed (still on the left toolbar); «My trades» added."
+    "Стоп на позиции: если вы переставили стоп (например, сначала поставили, потом исправили), на графике теперь один стоп — последний, а не два. Отдельной пунктирной линией показывается только стоп, перенесённый в безубыток или в плюс.",
+    "Меню правой кнопки: «Мои сделки».",
+    "Position stop: if you moved your stop while still in loss, the chart now shows only the latest stop instead of two. A dashed line is only shown for a stop moved to breakeven or profit."
   ],
-  "sig": "lL6hQo6CNddYD00tG5p2AOW9cplauU+pWHYFfx3vqsHIjfO0etb8MJ0g6KbrdzhdsBJTJUYAAmKF+Xg50BcZAg=="
+  "sig": "nH4/roFjzWlVUTOgMeDn37Pz4t2YY9mQI0JUT9BNWXOZOMp2F6cYZsU1oZ5P+aysavzGUebh9WhCxOI+sS1NBQ=="
 }
