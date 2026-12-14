@@ -1,13 +1,13 @@
 {
-  "build": 202612142015,
-  "label": "14.12 20:15",
-  "file": "orbita-update-202612142015.zip",
-  "size": 464483,
-  "sha256": "359941a19a890c2187343f981caac8826e94935a0313639584f66bf8e171b348",
+  "build": 202612142030,
+  "label": "14.12 20:30",
+  "file": "orbita-update-202612142030.zip",
+  "size": 464722,
+  "sha256": "45df457d1bce67e78d6563a98efb9c8374480434569278ac4f4c553e55ec1a99",
   "notes": [
-    "Новое: правая кнопка мыши на графике → «Мои сделки». На графике стрелками видно, где вы входили и выходили за последние 30 дней (Bybit, Binance, Gate): лонг — зелёная стрелка вверх, шорт — красная вниз, выход — с прибылью или убытком, вход и выход соединены пунктиром.",
-    "CVD — кнопка «Δ».",
-    "New: right-click → «My trades» shows your entries and exits on the chart with arrows (last 30 days, Bybit/Binance/Gate)."
+    "На карточках ОИ, объёма, CVD, фандинга, китов и на карте ликвидаций теперь есть пометка «Не финансовый совет».",
+    "Мои сделки — правая кнопка мыши на графике.",
+    "Data cards and the liquidation map now show a «Not financial advice» note."
   ],
-  "sig": "Bx3gje+okm3mnfmxksutHfN2ffDUJDSBhIvnD6QDsDbRusrXRcdrJZRcB1PZMLKZ1gqk9zITwQyZxCWaONCgAA=="
+  "sig": "0C7DNLMwzvO09UKveSKusf2GFB4qt00SdzOmCOd4E/PKpINLpMErX6V4eKajmP8vBL9SwjxCSryI27HtVUWgCg=="
 }
