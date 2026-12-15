@@ -1,13 +1,13 @@
 {
-  "build": 202612142135,
-  "label": "14.12 21:35",
-  "file": "orbita-update-202612142135.zip",
-  "size": 464775,
-  "sha256": "c2c03b8eb10868906d4905e8ac736fc3a66f034a8d897aafd8666479c02a238d",
+  "build": 202612151800,
+  "label": "15.12 18:00",
+  "file": "orbita-update-202612151800.zip",
+  "size": 466687,
+  "sha256": "ddf73cc5660bd390368fcc49f2c727e10ba86ff11bd030cd3c226eae76cdd01e",
   "notes": [
-    "Стоп на позиции: если вы переставили стоп (например, сначала поставили, потом исправили), на графике теперь один стоп — последний, а не два. Отдельной пунктирной линией показывается только стоп, перенесённый в безубыток или в плюс.",
-    "Меню правой кнопки: «Мои сделки».",
-    "Position stop: if you moved your stop while still in loss, the chart now shows only the latest stop instead of two. A dashed line is only shown for a stop moved to breakeven or profit."
+    "Новое: Режим стримера — кнопка на панели слева. Можно скрыть свои позиции с графика или скрыть суммы в $ и объём: тогда везде видны только проценты (на графике, в «Моих позициях», в «Моих сделках», в дневнике и в ответах голосового ассистента).",
+    "Один стоп на позиции, «Мои сделки».",
+    "New: Streamer mode (left toolbar). Hide your positions from the chart, or hide $ amounts and size so only percentages are shown everywhere."
   ],
-  "sig": "nH4/roFjzWlVUTOgMeDn37Pz4t2YY9mQI0JUT9BNWXOZOMp2F6cYZsU1oZ5P+aysavzGUebh9WhCxOI+sS1NBQ=="
+  "sig": "EqgHkiQFJo6nZO0jspXO0BcFsKnUwPY0cgGB+XZYtsYgoc1r3OwTW+XWWfCOx9PYbreqgtTJVAJ7lKzvxSibAw=="
 }
