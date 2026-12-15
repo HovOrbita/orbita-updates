@@ -1,13 +1,13 @@
 {
-  "build": 202612151800,
-  "label": "15.12 18:00",
-  "file": "orbita-update-202612151800.zip",
-  "size": 466687,
-  "sha256": "ddf73cc5660bd390368fcc49f2c727e10ba86ff11bd030cd3c226eae76cdd01e",
+  "build": 202612152010,
+  "label": "15.12 20:10",
+  "file": "orbita-update-202612152010.zip",
+  "size": 466948,
+  "sha256": "4ea45adf626845356124f942bdd87b8469db7305c168cf11f5144e36eed0435a",
   "notes": [
-    "Новое: Режим стримера — кнопка на панели слева. Можно скрыть свои позиции с графика или скрыть суммы в $ и объём: тогда везде видны только проценты (на графике, в «Моих позициях», в «Моих сделках», в дневнике и в ответах голосового ассистента).",
-    "Один стоп на позиции, «Мои сделки».",
-    "New: Streamer mode (left toolbar). Hide your positions from the chart, or hide $ amounts and size so only percentages are shown everywhere."
+    "Дневник: с сегодняшнего дня торговый день считается по UTC, как на криптобиржах (00:00 UTC). Прошлые дни остаются как были. Голосовой ассистент считает «сегодня» и «вчера» так же.",
+    "Режим стримера — кнопка на панели слева.",
+    "Journal: from today the trading day follows UTC (00:00 UTC), like crypto exchanges. Past days stay unchanged."
   ],
-  "sig": "EqgHkiQFJo6nZO0jspXO0BcFsKnUwPY0cgGB+XZYtsYgoc1r3OwTW+XWWfCOx9PYbreqgtTJVAJ7lKzvxSibAw=="
+  "sig": "4mzhoG986AwPRPO8NHg4/l1WPTXfSrBOt7gRMX+gPa7kWrHv8hx1f/sZnUwBjHpR2In+dun4s/QRHwGGs6lHDA=="
 }
