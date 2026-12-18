@@ -1,12 +1,12 @@
 {
-  "build": 202612181510,
-  "label": "18.12 15:10",
-  "file": "orbita-update-202612181510.zip",
-  "size": 470739,
-  "sha256": "7825712b6dc456c0e9b2d5e2fead650cba0121204579f6a22c8e0239232bd03e",
+  "build": 202612181520,
+  "label": "18.12 15:20",
+  "file": "orbita-update-202612181520.zip",
+  "size": 471166,
+  "sha256": "704ed8be044aca4cb9e5f6433977abaa176a0442eeca8f881db40ec625cc55bd",
   "notes": [
-    "Вход по аккаунту: регистрироваться и входить нужно только в главном окне — дополнительные окна откроются сами.",
-    "Account sign-in: only the main window asks for sign-in; extra windows open automatically."
+    "Вход по аккаунту: галочка «Запомнить меня». Без неё при следующем запуске программа снова спросит пароль. Почта подставляется сама.",
+    "Sign-in: “Remember me” checkbox. Without it, Orbita asks for the password on the next launch. Email is filled in automatically."
   ],
-  "sig": "ByWe6PNAKC0q0VhoBbeo+gE4ONlpMm4jMLzVY0bdfHp+c1oPloE9rAoeKVMOBudtYqyrZCdF2AUJQKxPHpM7CQ=="
+  "sig": "+OFIfMIFWzD+08VPMyMy2zN5RohparqTjtKHj3a24WUwokMUY0V+DaAuStaW0SYyGa46U2G150+K8WuSJkcECA=="
 }
