@@ -1,13 +1,12 @@
 {
-  "build": 202612152010,
-  "label": "15.12 20:10",
-  "file": "orbita-update-202612152010.zip",
-  "size": 466948,
-  "sha256": "4ea45adf626845356124f942bdd87b8469db7305c168cf11f5144e36eed0435a",
+  "build": 202612181510,
+  "label": "18.12 15:10",
+  "file": "orbita-update-202612181510.zip",
+  "size": 470739,
+  "sha256": "7825712b6dc456c0e9b2d5e2fead650cba0121204579f6a22c8e0239232bd03e",
   "notes": [
-    "Дневник: с сегодняшнего дня торговый день считается по UTC, как на криптобиржах (00:00 UTC). Прошлые дни остаются как были. Голосовой ассистент считает «сегодня» и «вчера» так же.",
-    "Режим стримера — кнопка на панели слева.",
-    "Journal: from today the trading day follows UTC (00:00 UTC), like crypto exchanges. Past days stay unchanged."
+    "Вход по аккаунту: регистрироваться и входить нужно только в главном окне — дополнительные окна откроются сами.",
+    "Account sign-in: only the main window asks for sign-in; extra windows open automatically."
   ],
-  "sig": "4mzhoG986AwPRPO8NHg4/l1WPTXfSrBOt7gRMX+gPa7kWrHv8hx1f/sZnUwBjHpR2In+dun4s/QRHwGGs6lHDA=="
+  "sig": "ByWe6PNAKC0q0VhoBbeo+gE4ONlpMm4jMLzVY0bdfHp+c1oPloE9rAoeKVMOBudtYqyrZCdF2AUJQKxPHpM7CQ=="
 }
