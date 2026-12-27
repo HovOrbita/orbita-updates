@@ -33,6 +33,13 @@
   @keyframes sub { to { opacity: 1; letter-spacing: 9px; } }
   .shine { position: absolute; top: 226px; height: 46px; width: 70px; left: 90px; opacity: 0; background: linear-gradient(100deg, rgba(255,255,255,0), rgba(255,255,255,.16), rgba(255,255,255,0)); transform: skewX(-18deg); animation: shine .75s ease-in-out 1.8s forwards; mix-blend-mode: screen; }
   @keyframes shine { 15% { opacity: 1; } 85% { opacity: 1; } to { left: 360px; opacity: 0; } }
+  /* новогодняя версия (1 декабря — 14 января): шапка падает на планету, идёт снег, поздравление */
+  .hat { display: none; }
+  .ny .hat { display: inline; opacity: 0; transform: translateY(-70px); animation: hatDrop .75s cubic-bezier(.3,1.5,.5,1) .95s forwards; }
+  @keyframes hatDrop { 30% { opacity: 1; } to { opacity: 1; transform: none; } }
+  .nyline { display: none; position: absolute; left: 0; right: 0; top: 306px; text-align: center; color: #ffd27a; font-size: 13px; font-weight: 600; letter-spacing: 1px; opacity: 0; animation: nyIn .8s ease-out 1.9s forwards; }
+  @keyframes nyIn { to { opacity: 1; letter-spacing: 2px; } }
+  .ny .nyline { display: block; }
 </style>
 </head>
 <body>
@@ -61,6 +68,13 @@
         <g id="back"></g>
       </g>
       <circle class="planet" cx="110" cy="90" r="34" fill="url(#pl)"/>
+      <!-- новогодняя шапка -->
+      <g class="hat"><g transform="translate(95.6 62.9) rotate(-20) scale(.37)">
+        <defs><linearGradient id="hatg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d5e"/><stop offset="1" stop-color="#c8202f"/></linearGradient></defs>
+        <path d="M -78 18 C -70 -60 -10 -118 78 -112 C 52 -92 44 -50 70 14 Z" fill="url(#hatg)"/>
+        <rect x="-92" y="2" width="176" height="36" rx="18" fill="#f4f7fb"/>
+        <circle cx="82" cy="-110" r="21" fill="#f4f7fb"/>
+      </g></g>
       <!-- передняя половина орбиты и луна перед планетой -->
       <g transform="rotate(-28 110 90)">
         <path class="ring" pathLength="1" d="M 206 90 A 96 38 0 0 1 14 90" fill="none" stroke="#4da8ff" stroke-width="7" stroke-linecap="round"/>
@@ -69,6 +83,7 @@
     </svg>
     <div class="title" id="title">Orbita Trading</div>
     <div class="sub">CRYPTO TERMINAL</div>
+    <div class="nyline" id="nyline">С Новым 2027 годом! ❄</div>
     <div class="shine"></div>
   </div>
 <script src="splash.js"></script>

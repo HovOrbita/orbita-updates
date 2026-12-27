@@ -99,3 +99,14 @@ html.phone .toast { max-width: none; }
 /* мобильное приложение (без компьютера): прячем то, что работает только с компьютером */
 html.app #phoneBtn, html.app #updBtn, html.app #railJournal, html.app #railTour, html.app #shotBtn { display: none !important; }
 html.app body { padding-top: env(safe-area-inset-top); }
+
+/* 25.12: подписи над графиком мельче, чтобы не закрывали свечи (О/М/Н/З, «к BTC», индикаторы) */
+html.phone .legend { font-size: 9.5px; left: 6px; line-height: 1.25; }
+html.phone .lg-head { gap: 5px; margin-bottom: 0; }
+html.phone .lg-sym { font-size: 12px; }
+html.phone .lg-info { transform: scale(.8); margin: 0 -3px; }
+html.phone .lg-ohlc { gap: 4px; flex-wrap: nowrap; white-space: nowrap; font-size: 9px; }
+html.phone .lg-ohlc b { margin-left: 1px; }
+html.phone .lg-corr { font-size: 8.5px; padding: 0 3px; }
+html.phone .lg-row { gap: 4px; padding: 0 4px; }
+html.phone .lg-vals { gap: 4px; }

@@ -30,6 +30,7 @@
       "src/**/*",
       "account-main.js",
       "journal-main.js",
+      "whales-main.js",
       "voice-main.js",
       "voice-preload.js"
     ],
@@ -45,7 +46,7 @@
       "category": "Finance"
     }
   },
-  "orbitaBuild": 202611300400,
-  "orbitaBuildLabel": "30.11 04:00",
-  "orbitaUpdates": "HovOrbita/orbita-updates"
+  "orbitaBuild": 202612280230,
+  "orbitaBuildLabel": "28.12 02:30",
+  "orbitaUpdates": "https://raw.githubusercontent.com/HovOrbita/orbita-updates/updates/channel2/latest.json"
 }
