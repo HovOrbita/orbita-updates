@@ -1,0 +1,18 @@
+name: Orbita ASR test phrases
+on:
+  push:
+    branches: [tts-src]
+    paths: [asr.sh, lines.json, .github/workflows/asr.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash asr.sh
+      - name: В ветку asr-test
+        run: |
+          cd out && git init -q -b asr-test && git add . && git -c user.name=orbita-bot -c user.email=bot@orbita.local commit -qm "asr ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" asr-test

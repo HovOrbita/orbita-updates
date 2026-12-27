@@ -1,21 +1,1052 @@
 [
- {"id":"g1","v":"Pavel","t":"Спросил терминал голосом."},
- {"id":"g2","v":"Pavel","t":"Орбита, как дела?"},
- {"id":"g3","v":"Irina","t":"Вы в двух сделках. Солана: плюс пятьсот двенадцать долларов. Пепе: плюс сто восемьдесят."},
- {"id":"g4","v":"Pavel","t":"Орбита, сколько до тейка по солане?"},
- {"id":"g5","v":"Irina","t":"Четыре процента. Там будет плюс девятьсот сорок девять долларов."},
- {"id":"s1","v":"Pavel","t":"Моя сделка — прямо на графике."},
- {"id":"s2","v":"Pavel","t":"Подключил биржу — и всё нарисовалось само."},
- {"id":"s3","v":"Pavel","t":"Вход."},
- {"id":"s4","v":"Pavel","t":"Тейки."},
- {"id":"s5","v":"Pavel","t":"Лимитка."},
- {"id":"s6","v":"Pavel","t":"Стоп."},
- {"id":"s8","v":"Pavel","t":"Прибыль считается вживую."},
- {"id":"s9","v":"Pavel","t":"Ключ только для чтения: программа не торгует."},
- {"id":"d1","v":"Pavel","t":"Дневник трейдера, который ведётся сам."},
- {"id":"d2","v":"Pavel","t":"Итог месяца, винрейт, лучший и худший день."},
- {"id":"d3","v":"Pavel","t":"Сделки сами приходят с бирж."},
- {"id":"d4","v":"Pavel","t":"Каждая сделка: вход, выход, результат."},
- {"id":"d5","v":"Pavel","t":"А при закрытии — снимки графика."},
- {"id":"e1","v":"Pavel","t":"Орбита Трейдинг. Старт пятнадцатого января. Ссылка в профиле."}
+{
+"id": "v0_00",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита сколько стоит биткоин"
+},
+{
+"id": "v0_01",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита как дела"
+},
+{
+"id": "v0_02",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита ты робот"
+},
+{
+"id": "v0_03",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита открой график хайп"
+},
+{
+"id": "v0_04",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита что там по солане"
+},
+{
+"id": "v0_05",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита какой рынок сегодня"
+},
+{
+"id": "v0_06",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита что растет"
+},
+{
+"id": "v0_07",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита фандинг по эфиру"
+},
+{
+"id": "v0_08",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита открытый интерес по биткоину"
+},
+{
+"id": "v0_09",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита мои позиции"
+},
+{
+"id": "v0_10",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита сколько до тейка"
+},
+{
+"id": "v0_11",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита поставь оповещение на сто тысяч"
+},
+{
+"id": "v0_12",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита какой эр эс ай по эфиру"
+},
+{
+"id": "v0_13",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита что такое лонг"
+},
+{
+"id": "v0_14",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита как поставить оповещение"
+},
+{
+"id": "v0_15",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита покажи четыре графика"
+},
+{
+"id": "v0_16",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита светлая тема"
+},
+{
+"id": "v0_17",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита добавь эр эс ай"
+},
+{
+"id": "v0_18",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита сделай снимок"
+},
+{
+"id": "v0_19",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита эфир на пятнадцать минут"
+},
+{
+"id": "v0_20",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита итог дня"
+},
+{
+"id": "v0_21",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита какое сегодня число"
+},
+{
+"id": "v0_22",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита расскажи шутку"
+},
+{
+"id": "v0_23",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита кто тебя создал"
+},
+{
+"id": "v0_24",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита сколько процентов до ста двадцати тысяч по биткоину"
+},
+{
+"id": "v0_25",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита где ликвидация при плече десять"
+},
+{
+"id": "v0_26",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита когда открывается нью йорк"
+},
+{
+"id": "v0_27",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита добавь пепе в список"
+},
+{
+"id": "v0_28",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита какой тренд"
+},
+{
+"id": "v0_29",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита максимум биткоина за сутки"
+},
+{
+"id": "v0_30",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита скока стоит битка"
+},
+{
+"id": "v0_31",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита чо там по рынку"
+},
+{
+"id": "v0_32",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита как биткоин за неделю"
+},
+{
+"id": "v0_33",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита что ты умеешь"
+},
+{
+"id": "v0_34",
+"voice": "ru-RU-DmitryNeural",
+"t": "орбита замолчи"
+},
+{
+"id": "v1_00",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита сколько стоит биткоин"
+},
+{
+"id": "v1_01",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита как дела"
+},
+{
+"id": "v1_02",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита ты робот"
+},
+{
+"id": "v1_03",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита открой график хайп"
+},
+{
+"id": "v1_04",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита что там по солане"
+},
+{
+"id": "v1_05",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита какой рынок сегодня"
+},
+{
+"id": "v1_06",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита что растет"
+},
+{
+"id": "v1_07",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита фандинг по эфиру"
+},
+{
+"id": "v1_08",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита открытый интерес по биткоину"
+},
+{
+"id": "v1_09",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита мои позиции"
+},
+{
+"id": "v1_10",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита сколько до тейка"
+},
+{
+"id": "v1_11",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита поставь оповещение на сто тысяч"
+},
+{
+"id": "v1_12",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита какой эр эс ай по эфиру"
+},
+{
+"id": "v1_13",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита что такое лонг"
+},
+{
+"id": "v1_14",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита как поставить оповещение"
+},
+{
+"id": "v1_15",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита покажи четыре графика"
+},
+{
+"id": "v1_16",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита светлая тема"
+},
+{
+"id": "v1_17",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита добавь эр эс ай"
+},
+{
+"id": "v1_18",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита сделай снимок"
+},
+{
+"id": "v1_19",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита эфир на пятнадцать минут"
+},
+{
+"id": "v1_20",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита итог дня"
+},
+{
+"id": "v1_21",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита какое сегодня число"
+},
+{
+"id": "v1_22",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита расскажи шутку"
+},
+{
+"id": "v1_23",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита кто тебя создал"
+},
+{
+"id": "v1_24",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита сколько процентов до ста двадцати тысяч по биткоину"
+},
+{
+"id": "v1_25",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита где ликвидация при плече десять"
+},
+{
+"id": "v1_26",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита когда открывается нью йорк"
+},
+{
+"id": "v1_27",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита добавь пепе в список"
+},
+{
+"id": "v1_28",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита какой тренд"
+},
+{
+"id": "v1_29",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита максимум биткоина за сутки"
+},
+{
+"id": "v1_30",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита скока стоит битка"
+},
+{
+"id": "v1_31",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита чо там по рынку"
+},
+{
+"id": "v1_32",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита как биткоин за неделю"
+},
+{
+"id": "v1_33",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита что ты умеешь"
+},
+{
+"id": "v1_34",
+"voice": "ru-RU-SvetlanaNeural",
+"t": "орбита замолчи"
+},
+{
+"id": "v2_00",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита сколько стоит биткоин"
+},
+{
+"id": "v2_01",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита как дела"
+},
+{
+"id": "v2_02",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита ты робот"
+},
+{
+"id": "v2_03",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита открой график хайп"
+},
+{
+"id": "v2_04",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита что там по солане"
+},
+{
+"id": "v2_05",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита какой рынок сегодня"
+},
+{
+"id": "v2_06",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита что растет"
+},
+{
+"id": "v2_07",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита фандинг по эфиру"
+},
+{
+"id": "v2_08",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита открытый интерес по биткоину"
+},
+{
+"id": "v2_09",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита мои позиции"
+},
+{
+"id": "v2_10",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита сколько до тейка"
+},
+{
+"id": "v2_11",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита поставь оповещение на сто тысяч"
+},
+{
+"id": "v2_12",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита какой эр эс ай по эфиру"
+},
+{
+"id": "v2_13",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита что такое лонг"
+},
+{
+"id": "v2_14",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита как поставить оповещение"
+},
+{
+"id": "v2_15",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита покажи четыре графика"
+},
+{
+"id": "v2_16",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита светлая тема"
+},
+{
+"id": "v2_17",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита добавь эр эс ай"
+},
+{
+"id": "v2_18",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита сделай снимок"
+},
+{
+"id": "v2_19",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита эфир на пятнадцать минут"
+},
+{
+"id": "v2_20",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита итог дня"
+},
+{
+"id": "v2_21",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита какое сегодня число"
+},
+{
+"id": "v2_22",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита расскажи шутку"
+},
+{
+"id": "v2_23",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита кто тебя создал"
+},
+{
+"id": "v2_24",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита сколько процентов до ста двадцати тысяч по биткоину"
+},
+{
+"id": "v2_25",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита где ликвидация при плече десять"
+},
+{
+"id": "v2_26",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита когда открывается нью йорк"
+},
+{
+"id": "v2_27",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита добавь пепе в список"
+},
+{
+"id": "v2_28",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита какой тренд"
+},
+{
+"id": "v2_29",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита максимум биткоина за сутки"
+},
+{
+"id": "v2_30",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита скока стоит битка"
+},
+{
+"id": "v2_31",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита чо там по рынку"
+},
+{
+"id": "v2_32",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита как биткоин за неделю"
+},
+{
+"id": "v2_33",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита что ты умеешь"
+},
+{
+"id": "v2_34",
+"voice": "uk-UA-OstapNeural",
+"t": "орбита замолчи"
+},
+{
+"id": "v3_00",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита сколько стоит биткоин"
+},
+{
+"id": "v3_01",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита как дела"
+},
+{
+"id": "v3_02",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита ты робот"
+},
+{
+"id": "v3_03",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита открой график хайп"
+},
+{
+"id": "v3_04",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита что там по солане"
+},
+{
+"id": "v3_05",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита какой рынок сегодня"
+},
+{
+"id": "v3_06",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита что растет"
+},
+{
+"id": "v3_07",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита фандинг по эфиру"
+},
+{
+"id": "v3_08",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита открытый интерес по биткоину"
+},
+{
+"id": "v3_09",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита мои позиции"
+},
+{
+"id": "v3_10",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита сколько до тейка"
+},
+{
+"id": "v3_11",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита поставь оповещение на сто тысяч"
+},
+{
+"id": "v3_12",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита какой эр эс ай по эфиру"
+},
+{
+"id": "v3_13",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита что такое лонг"
+},
+{
+"id": "v3_14",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита как поставить оповещение"
+},
+{
+"id": "v3_15",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита покажи четыре графика"
+},
+{
+"id": "v3_16",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита светлая тема"
+},
+{
+"id": "v3_17",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита добавь эр эс ай"
+},
+{
+"id": "v3_18",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита сделай снимок"
+},
+{
+"id": "v3_19",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита эфир на пятнадцать минут"
+},
+{
+"id": "v3_20",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита итог дня"
+},
+{
+"id": "v3_21",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита какое сегодня число"
+},
+{
+"id": "v3_22",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита расскажи шутку"
+},
+{
+"id": "v3_23",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита кто тебя создал"
+},
+{
+"id": "v3_24",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита сколько процентов до ста двадцати тысяч по биткоину"
+},
+{
+"id": "v3_25",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита где ликвидация при плече десять"
+},
+{
+"id": "v3_26",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита когда открывается нью йорк"
+},
+{
+"id": "v3_27",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита добавь пепе в список"
+},
+{
+"id": "v3_28",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита какой тренд"
+},
+{
+"id": "v3_29",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита максимум биткоина за сутки"
+},
+{
+"id": "v3_30",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита скока стоит битка"
+},
+{
+"id": "v3_31",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита чо там по рынку"
+},
+{
+"id": "v3_32",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита как биткоин за неделю"
+},
+{
+"id": "v3_33",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита что ты умеешь"
+},
+{
+"id": "v3_34",
+"voice": "kk-KZ-DauletNeural",
+"t": "орбита замолчи"
+},
+{
+"id": "v4_00",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита сколько стоит биткоин"
+},
+{
+"id": "v4_01",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита как дела"
+},
+{
+"id": "v4_02",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита ты робот"
+},
+{
+"id": "v4_03",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита открой график хайп"
+},
+{
+"id": "v4_04",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита что там по солане"
+},
+{
+"id": "v4_05",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита какой рынок сегодня"
+},
+{
+"id": "v4_06",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита что растет"
+},
+{
+"id": "v4_07",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита фандинг по эфиру"
+},
+{
+"id": "v4_08",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита открытый интерес по биткоину"
+},
+{
+"id": "v4_09",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита мои позиции"
+},
+{
+"id": "v4_10",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита сколько до тейка"
+},
+{
+"id": "v4_11",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита поставь оповещение на сто тысяч"
+},
+{
+"id": "v4_12",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита какой эр эс ай по эфиру"
+},
+{
+"id": "v4_13",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита что такое лонг"
+},
+{
+"id": "v4_14",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита как поставить оповещение"
+},
+{
+"id": "v4_15",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита покажи четыре графика"
+},
+{
+"id": "v4_16",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита светлая тема"
+},
+{
+"id": "v4_17",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита добавь эр эс ай"
+},
+{
+"id": "v4_18",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита сделай снимок"
+},
+{
+"id": "v4_19",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита эфир на пятнадцать минут"
+},
+{
+"id": "v4_20",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита итог дня"
+},
+{
+"id": "v4_21",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита какое сегодня число"
+},
+{
+"id": "v4_22",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита расскажи шутку"
+},
+{
+"id": "v4_23",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита кто тебя создал"
+},
+{
+"id": "v4_24",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита сколько процентов до ста двадцати тысяч по биткоину"
+},
+{
+"id": "v4_25",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита где ликвидация при плече десять"
+},
+{
+"id": "v4_26",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита когда открывается нью йорк"
+},
+{
+"id": "v4_27",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита добавь пепе в список"
+},
+{
+"id": "v4_28",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита какой тренд"
+},
+{
+"id": "v4_29",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита максимум биткоина за сутки"
+},
+{
+"id": "v4_30",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита скока стоит битка"
+},
+{
+"id": "v4_31",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита чо там по рынку"
+},
+{
+"id": "v4_32",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита как биткоин за неделю"
+},
+{
+"id": "v4_33",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита что ты умеешь"
+},
+{
+"id": "v4_34",
+"voice": "kk-KZ-AigulNeural",
+"t": "орбита замолчи"
+},
+{
+"id": "v5_00",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита сколько стоит биткоин"
+},
+{
+"id": "v5_01",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита как дела"
+},
+{
+"id": "v5_02",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита ты робот"
+},
+{
+"id": "v5_03",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита открой график хайп"
+},
+{
+"id": "v5_04",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита что там по солане"
+},
+{
+"id": "v5_05",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита какой рынок сегодня"
+},
+{
+"id": "v5_06",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита что растет"
+},
+{
+"id": "v5_07",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита фандинг по эфиру"
+},
+{
+"id": "v5_08",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита открытый интерес по биткоину"
+},
+{
+"id": "v5_09",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита мои позиции"
+},
+{
+"id": "v5_10",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита сколько до тейка"
+},
+{
+"id": "v5_11",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита поставь оповещение на сто тысяч"
+},
+{
+"id": "v5_12",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита какой эр эс ай по эфиру"
+},
+{
+"id": "v5_13",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита что такое лонг"
+},
+{
+"id": "v5_14",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита как поставить оповещение"
+},
+{
+"id": "v5_15",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита покажи четыре графика"
+},
+{
+"id": "v5_16",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита светлая тема"
+},
+{
+"id": "v5_17",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита добавь эр эс ай"
+},
+{
+"id": "v5_18",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита сделай снимок"
+},
+{
+"id": "v5_19",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита эфир на пятнадцать минут"
+},
+{
+"id": "v5_20",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита итог дня"
+},
+{
+"id": "v5_21",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита какое сегодня число"
+},
+{
+"id": "v5_22",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита расскажи шутку"
+},
+{
+"id": "v5_23",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита кто тебя создал"
+},
+{
+"id": "v5_24",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита сколько процентов до ста двадцати тысяч по биткоину"
+},
+{
+"id": "v5_25",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита где ликвидация при плече десять"
+},
+{
+"id": "v5_26",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита когда открывается нью йорк"
+},
+{
+"id": "v5_27",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита добавь пепе в список"
+},
+{
+"id": "v5_28",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита какой тренд"
+},
+{
+"id": "v5_29",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита максимум биткоина за сутки"
+},
+{
+"id": "v5_30",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита скока стоит битка"
+},
+{
+"id": "v5_31",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита чо там по рынку"
+},
+{
+"id": "v5_32",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита как биткоин за неделю"
+},
+{
+"id": "v5_33",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита что ты умеешь"
+},
+{
+"id": "v5_34",
+"voice": "uz-UZ-SardorNeural",
+"t": "орбита замолчи"
+}
 ]
