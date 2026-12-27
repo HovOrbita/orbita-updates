@@ -1,14 +1,14 @@
 {
-  "build": 202612280245,
-  "label": "28.12 02:45",
-  "file": "orbita-update-202612280245.zip",
-  "size": 498037,
-  "sha256": "109ed526758dcf81d11586744ab7903157cef043ddeb24455f6d9ec3fbea344d",
+  "build": 202612280320,
+  "label": "28.12 03:20",
+  "file": "orbita-update-202612280320.zip",
+  "size": 499387,
+  "sha256": "b87a0788fad40c62d7ae19dc2a64bb07027f3bd84b4f184ed8f9aa8ecde81632",
   "notes": [
-    "Голосовой помощник Орбита понимает акцент и ломаный русский: «как дила», «скока стоит битка», «ти робот».",
-    "Сотни новых вопросов: рынок, лидеры роста, RSI, тренд, сессии, словарь трейдера, оповещения голосом, управление графиками.",
-    "Исправления движка графика.",
-    "Voice assistant understands accents; many new questions; chart engine fixes."
+    "Голосовой помощник понимает гораздо лучше: слушают два распознавателя сразу — словарный и свободный, ответ берётся из того, кто понял.",
+    "Понимает акцент и ломаный русский: «как дила», «скока стоит битка», «то робот», «фан день по эфиру».",
+    "«Открой график хайп» открывает монету Hype.",
+    "Voice assistant: two recognizers, accents, Hype fix."
   ],
-  "sig": "Q+8/JSeGa+fYGCWHmty/X/e4vHmcwnEADWTwjcH/HY8zgi/X21CUVrXvvhC211ldg5f3nbUX+z7BhggEwi1zAQ=="
+  "sig": "DwWQR9awyavbLyyqpla3cXT7qIyxrui67ZL36NWlQ4mqN7bflTbDegsdUpfBGPgx7eK1PLWnUPJ3RiLrtVhxDQ=="
 }
