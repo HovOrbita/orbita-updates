@@ -1,14 +1,13 @@
 {
-  "build": 202612280345,
-  "label": "28.12 03:45",
-  "file": "orbita-update-202612280345.zip",
-  "size": 500168,
-  "sha256": "d98c6927487b6394e0dce676008be18b4a97303ced76be2b1cb9ac1e2c95da23",
+  "build": 202612280355,
+  "label": "28.12 03:55",
+  "file": "orbita-update-202612280355.zip",
+  "size": 500211,
+  "sha256": "71b8a32509a3c7bb1e1d2d61147a570908ddb5e57e6a929d21bd67d78cf5a68e",
   "notes": [
-    "Голосовой помощник ждёт конец фразы: если вы сделали паузу («поставь оповещение на биткоин… на сто тысяч»), Орбита соберёт фразу целиком.",
-    "Лучше понимает «что такое фандинг» и оповещения с числами.",
-    "В окне микрофона видно последние вопросы и ответы.",
-    "Voice assistant waits for the end of the phrase; better alerts and definitions."
+    "Голосовой помощник дослушивает до конца: ждёт паузы между словами (до 2,5 секунды), а не отвечает на первое слово.",
+    "Пока ждёт продолжения, кнопка показывает «Слушаю».",
+    "Voice assistant waits for pauses between words before answering."
   ],
-  "sig": "5t66YteghjdoEJqqQgkenFGrRKLDwfYweXwBfvCABZTlHX7oPBcV7vOi+Q2+J9grCjHVeJoVM4TGMMgjeyl7Aw=="
+  "sig": "g2sptrOVqIT8lSsBBVZ1d6ZoGTeIhLSphymXE7kqR7TSEFfBu1LrrV+802GtxBx3ELwXkcfY8K38ZVvCLg4DDg=="
 }
