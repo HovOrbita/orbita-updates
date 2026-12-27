@@ -1,0 +1,14 @@
+{
+  "build": 202612280230,
+  "label": "28.12 02:30",
+  "file": "orbita-update-202612280230.zip",
+  "size": 496455,
+  "sha256": "9c46f59e03b3c70a7f214c65616d762a5b94d1e751a26ebe5f010e6c94b71a17",
+  "notes": [
+    "Голосовой помощник Орбита: отвечает на сотни новых вопросов — рынок, лидеры роста, RSI, тренд, сессии, словарь трейдера, оповещения голосом, управление графиками.",
+    "Исправления движка графика: точнее шкала цены, метки не налезают, меньше нагрузка на процессор, переподключение после сна.",
+    "Новый ключ подписи обновлений.",
+    "Voice assistant answers many more questions; chart engine fixes; new update signing key."
+  ],
+  "sig": "Wycot565slj6EO4yxxhKKCUBbMkP3+66hMO7ejpzrKofWg8Z4RvBWAjqoWExb7fSdpnDQlrH6cSwp6Uofc/DBw=="
+}
