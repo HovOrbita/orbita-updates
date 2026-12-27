@@ -1,14 +1,14 @@
 {
-  "build": 202612280320,
-  "label": "28.12 03:20",
-  "file": "orbita-update-202612280320.zip",
-  "size": 499387,
-  "sha256": "b87a0788fad40c62d7ae19dc2a64bb07027f3bd84b4f184ed8f9aa8ecde81632",
+  "build": 202612280345,
+  "label": "28.12 03:45",
+  "file": "orbita-update-202612280345.zip",
+  "size": 500168,
+  "sha256": "d98c6927487b6394e0dce676008be18b4a97303ced76be2b1cb9ac1e2c95da23",
   "notes": [
-    "Голосовой помощник понимает гораздо лучше: слушают два распознавателя сразу — словарный и свободный, ответ берётся из того, кто понял.",
-    "Понимает акцент и ломаный русский: «как дила», «скока стоит битка», «то робот», «фан день по эфиру».",
-    "«Открой график хайп» открывает монету Hype.",
-    "Voice assistant: two recognizers, accents, Hype fix."
+    "Голосовой помощник ждёт конец фразы: если вы сделали паузу («поставь оповещение на биткоин… на сто тысяч»), Орбита соберёт фразу целиком.",
+    "Лучше понимает «что такое фандинг» и оповещения с числами.",
+    "В окне микрофона видно последние вопросы и ответы.",
+    "Voice assistant waits for the end of the phrase; better alerts and definitions."
   ],
-  "sig": "DwWQR9awyavbLyyqpla3cXT7qIyxrui67ZL36NWlQ4mqN7bflTbDegsdUpfBGPgx7eK1PLWnUPJ3RiLrtVhxDQ=="
+  "sig": "5t66YteghjdoEJqqQgkenFGrRKLDwfYweXwBfvCABZTlHX7oPBcV7vOi+Q2+J9grCjHVeJoVM4TGMMgjeyl7Aw=="
 }
