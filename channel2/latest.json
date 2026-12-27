@@ -1,12 +1,13 @@
 {
-  "build": 202612280400,
-  "label": "28.12 04:00",
-  "file": "orbita-update-202612280400.zip",
-  "size": 500304,
-  "sha256": "fefd2749a0e82a85e15394cd203fb72534194470b6bd022557b928aada99c0d6",
+  "build": 202612280410,
+  "label": "28.12 04:10",
+  "file": "orbita-update-202612280410.zip",
+  "size": 500831,
+  "sha256": "df73a767783159c248896a4e20b283693210a83e4d55fa4f2d84e6df89bf1a6d",
   "notes": [
-    "«Что такое фандинг» — теперь объясняет. Распознаватель часто слышит «фандинг» как «фан» или «фанты» — Орбита это понимает.",
-    "Voice assistant: understands «фан»/«фанты» as funding."
+    "«Что такое…» работает для всех терминов: открытый интерес, лонг, шорт, плечо, ликвидация и другие — даже если распознаватель расслышал вопрос частично.",
+    "Оповещения голосом: «на сто тысяч» больше не превращается в 1 000. Если цена не похожа на правду — Орбита переспросит.",
+    "Voice assistant: definitions for all terms, safer alerts."
   ],
-  "sig": "L0j1OuQu1Dtn7cn76MdmRP4NW7kl82d+xkSqzIm6ZUzIFNmaiqvvBKCPoR49QaNVvkhe3ERvu3LPJ3bI1MkgBg=="
+  "sig": "A/dpXv1AJi9bA2nnxVWzMOcH9rWL3Co5TIIaQqel0WhsKhZqealUxF0NkgepU83WUGcEm0UJ+7h49dEGioIACw=="
 }
