@@ -1,13 +1,12 @@
 {
-  "build": 202612280355,
-  "label": "28.12 03:55",
-  "file": "orbita-update-202612280355.zip",
-  "size": 500211,
-  "sha256": "71b8a32509a3c7bb1e1d2d61147a570908ddb5e57e6a929d21bd67d78cf5a68e",
+  "build": 202612280400,
+  "label": "28.12 04:00",
+  "file": "orbita-update-202612280400.zip",
+  "size": 500304,
+  "sha256": "fefd2749a0e82a85e15394cd203fb72534194470b6bd022557b928aada99c0d6",
   "notes": [
-    "Голосовой помощник дослушивает до конца: ждёт паузы между словами (до 2,5 секунды), а не отвечает на первое слово.",
-    "Пока ждёт продолжения, кнопка показывает «Слушаю».",
-    "Voice assistant waits for pauses between words before answering."
+    "«Что такое фандинг» — теперь объясняет. Распознаватель часто слышит «фандинг» как «фан» или «фанты» — Орбита это понимает.",
+    "Voice assistant: understands «фан»/«фанты» as funding."
   ],
-  "sig": "g2sptrOVqIT8lSsBBVZ1d6ZoGTeIhLSphymXE7kqR7TSEFfBu1LrrV+802GtxBx3ELwXkcfY8K38ZVvCLg4DDg=="
+  "sig": "L0j1OuQu1Dtn7cn76MdmRP4NW7kl82d+xkSqzIm6ZUzIFNmaiqvvBKCPoR49QaNVvkhe3ERvu3LPJ3bI1MkgBg=="
 }
