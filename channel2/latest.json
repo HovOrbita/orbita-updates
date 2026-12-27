@@ -1,14 +1,14 @@
 {
-  "build": 202612280230,
-  "label": "28.12 02:30",
-  "file": "orbita-update-202612280230.zip",
-  "size": 496455,
-  "sha256": "9c46f59e03b3c70a7f214c65616d762a5b94d1e751a26ebe5f010e6c94b71a17",
+  "build": 202612280245,
+  "label": "28.12 02:45",
+  "file": "orbita-update-202612280245.zip",
+  "size": 498037,
+  "sha256": "109ed526758dcf81d11586744ab7903157cef043ddeb24455f6d9ec3fbea344d",
   "notes": [
-    "Голосовой помощник Орбита: отвечает на сотни новых вопросов — рынок, лидеры роста, RSI, тренд, сессии, словарь трейдера, оповещения голосом, управление графиками.",
-    "Исправления движка графика: точнее шкала цены, метки не налезают, меньше нагрузка на процессор, переподключение после сна.",
-    "Новый ключ подписи обновлений.",
-    "Voice assistant answers many more questions; chart engine fixes; new update signing key."
+    "Голосовой помощник Орбита понимает акцент и ломаный русский: «как дила», «скока стоит битка», «ти робот».",
+    "Сотни новых вопросов: рынок, лидеры роста, RSI, тренд, сессии, словарь трейдера, оповещения голосом, управление графиками.",
+    "Исправления движка графика.",
+    "Voice assistant understands accents; many new questions; chart engine fixes."
   ],
-  "sig": "Wycot565slj6EO4yxxhKKCUBbMkP3+66hMO7ejpzrKofWg8Z4RvBWAjqoWExb7fSdpnDQlrH6cSwp6Uofc/DBw=="
+  "sig": "Q+8/JSeGa+fYGCWHmty/X/e4vHmcwnEADWTwjcH/HY8zgi/X21CUVrXvvhC211ldg5f3nbUX+z7BhggEwi1zAQ=="
 }
