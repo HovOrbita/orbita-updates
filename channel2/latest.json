@@ -1,12 +1,12 @@
 {
-  "build": 202612280715,
-  "label": "28.12 07:15",
-  "file": "orbita-update-202612280715.zip",
-  "size": 506273,
-  "sha256": "ab6912ca26eae98de3a47fb1b17727ec97c134b209afc76c1472b055815f20b0",
+  "build": 202612280730,
+  "label": "28.12 07:30",
+  "file": "orbita-update-202612280730.zip",
+  "size": 506555,
+  "sha256": "cb0a28f1418f09aaa4c0529a4326deaf3d51a82a452fa5053c01bb59b032dc5c",
   "notes": [
-    "Голосовой помощник: «покажи четырёх графика», «эф биткоин» и другие мелкие исправления. На 197 тестовых записях команд разными голосами понимает 179.",
-    "Voice assistant: small recognition fixes."
+    "AI-разметка: узнаёт треугольники и клинья (восходящий, нисходящий, симметричный) по сходящимся трендовым линиям.",
+    "AI markup: triangles and wedges."
   ],
-  "sig": "8xW0ys2S9C7MufZlggzSVzChIoKsciKm/sIf17VV7gD6rb5jtNimR58iXrFG8ePHVFFzMoCf7gLBG4DP/VtdCA=="
+  "sig": "flNAX/emsZ9JlDHAo1b9QmAab7t2kqtpbtw1X7KKPWnC+DnS14NRLmitnIVBy9u3j0QFOVMcei+mUf4TRoHxCg=="
 }
