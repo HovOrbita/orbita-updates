@@ -1,13 +1,12 @@
 {
-  "build": 202612280545,
-  "label": "28.12 05:45",
-  "file": "orbita-update-202612280545.zip",
-  "size": 505053,
-  "sha256": "ccd15a3d62adbe3ca0f337319327901423730a5569d3b14e9c7a55e36fc76126",
+  "build": 202612280600,
+  "label": "28.12 06:00",
+  "file": "orbita-update-202612280600.zip",
+  "size": 505285,
+  "sha256": "24611aaaa255c0bb8604e5b996db7ac636f0246e96a77678bd275d030f7e4dd6",
   "notes": [
-    "AI-разметка нового поколения: восходящие и нисходящие каналы, боковики, трендовые поддержки и сопротивления, ключевые уровни — аккуратно, только по видимой части графика и с понятными подписями.",
-    "Каналы и боковики проверяются строго: почти все свечи внутри, касания обеих границ.",
-    "New-generation AI markup: channels, ranges, trendlines, key levels."
+    "AI-разметка: подписи в аккуратных плашках с ценами уровней, строже определяет боковик (без тренда внутри).",
+    "AI markup: label pills with prices, stricter range detection."
   ],
-  "sig": "786b0BFUZ3+VLoCIKTpYqGUKKre+jHjjBVCMiReikkCLRfTQr2U+K6VIZSPE1BNzn5mx+XdqYKyC/pzJc6+QBQ=="
+  "sig": "2Auq2solXhgHZFeK28S8L4jDXYC5sgJvYcmgRxSPwG0E46rwsItwTOwOUZeIRO3rJmFcwCZYJ5rHhuwzrZjkAA=="
 }
