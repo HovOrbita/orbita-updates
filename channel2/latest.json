@@ -1,12 +1,12 @@
 {
-  "build": 202612280730,
-  "label": "28.12 07:30",
-  "file": "orbita-update-202612280730.zip",
-  "size": 506555,
-  "sha256": "cb0a28f1418f09aaa4c0529a4326deaf3d51a82a452fa5053c01bb59b032dc5c",
+  "build": 202612281215,
+  "label": "28.12 12:15",
+  "file": "orbita-update-202612281215.zip",
+  "size": 506780,
+  "sha256": "3d761703d691bb1f3f0b3bf91794fa118321ce1145930c4db4c879cb8c9c3a3c",
   "notes": [
-    "AI-разметка: узнаёт треугольники и клинья (восходящий, нисходящий, симметричный) по сходящимся трендовым линиям.",
-    "AI markup: triangles and wedges."
+    "Голосовой помощник по журналу Hov: «что такое хай / харви» → халвинг, «что такое дата вик» → боковик, «какой эр … ай» → RSI, «пи робот» → ты робот, «биткоин вырастет» → без прогнозов. Слово «Норбита» тоже узнаётся как «Орбита».",
+    "Voice assistant fixes from real usage log."
   ],
-  "sig": "flNAX/emsZ9JlDHAo1b9QmAab7t2kqtpbtw1X7KKPWnC+DnS14NRLmitnIVBy9u3j0QFOVMcei+mUf4TRoHxCg=="
+  "sig": "FjfTG0/DqjOs4OpFoj8yYtXFWcCwLxY6zjeOgWJb80j4ktUgj2IoBnUCK4AlrFOE+h3iobDVQqwTwWWctK/gBw=="
 }
