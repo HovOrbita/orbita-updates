@@ -1,12 +1,13 @@
 {
-  "build": 202612280645,
-  "label": "28.12 06:45",
-  "file": "orbita-update-202612280645.zip",
-  "size": 505545,
-  "sha256": "8c9a3f34d9c5f592b2ae31688c8b596ab7c994724fe025534c871f3e2feb87a2",
+  "build": 202612280700,
+  "label": "28.12 07:00",
+  "file": "orbita-update-202612280700.zip",
+  "size": 506172,
+  "sha256": "d12619dc0fa9ddfa24e2f938e309519f6093fcfe8b53fdaad1852108758f8eb5",
   "notes": [
-    "Голосовой помощник: проверен на 400 записях разными голосами — понимает RSI в разных формах («какой си», «росы»), «до стопа», «в биткоинах», «приблизь», «что роста» и проглоченные буквы («фира» → эфир).",
-    "Voice assistant: more robust recognition fixes."
+    "Голосовой помощник: словарь распознавания исправлен — 55 слов, которых модель не знала (тёмная, ещё, вперёд, макд, боковик, халвинг…), заменены на понятные ей формы. «Что такое…» на тестовых записях: 86 из 87.",
+    "AI-разметка: канал и боковик больше не рисуются одновременно.",
+    "Voice: recognition vocabulary fixed; AI markup: no channel+range overlap."
   ],
-  "sig": "H3HgA954N5pGO01/wXv4VHfrp+okfCAEodnPlj8linfIOxvcEBsfpb5x+YNTqRxd1KkwGr/aEW5tF61yCiRGAQ=="
+  "sig": "CGgsdp68XgXoS6EEoy/PTfTpyfoZelv7BQISaIOAEw+mB2PhGUh9X5I2rbMq0LScHg6AaIsyesqGtFvIwiJRCQ=="
 }
