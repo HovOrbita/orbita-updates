@@ -1,13 +1,13 @@
 {
-  "build": 202612280510,
-  "label": "28.12 05:10",
-  "file": "orbita-update-202612280510.zip",
-  "size": 501564,
-  "sha256": "b30d02a48f8b1693aba6f62bed7883e5ca82e9ae8d3d07d45154731107041669",
+  "build": 202612280545,
+  "label": "28.12 05:45",
+  "file": "orbita-update-202612280545.zip",
+  "size": 505053,
+  "sha256": "ccd15a3d62adbe3ca0f337319327901423730a5569d3b14e9c7a55e36fc76126",
   "notes": [
-    "Голосовой помощник понимает «что такое…» даже если термин разорван или искажён: «бока вик» → боковик, «хал винг» → халвинг, «альт коэны» → альткоины.",
-    "В тесте на 87 записях «что такое…» разными голосами понимает 84 (было 64).",
-    "Voice assistant: fuzzy term matching for definitions."
+    "AI-разметка нового поколения: восходящие и нисходящие каналы, боковики, трендовые поддержки и сопротивления, ключевые уровни — аккуратно, только по видимой части графика и с понятными подписями.",
+    "Каналы и боковики проверяются строго: почти все свечи внутри, касания обеих границ.",
+    "New-generation AI markup: channels, ranges, trendlines, key levels."
   ],
-  "sig": "9RDQoJ1HHxwYxWr2cjbsF+yMdUVC+im0XNEPdZQiBBOFOgODTORzVCmIwvWiinV157d+CiJA1Jv9jofKRn0ABQ=="
+  "sig": "786b0BFUZ3+VLoCIKTpYqGUKKre+jHjjBVCMiReikkCLRfTQr2U+K6VIZSPE1BNzn5mx+XdqYKyC/pzJc6+QBQ=="
 }
