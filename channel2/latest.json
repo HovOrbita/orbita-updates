@@ -1,12 +1,13 @@
 {
-  "build": 202612281215,
-  "label": "28.12 12:15",
-  "file": "orbita-update-202612281215.zip",
-  "size": 506780,
-  "sha256": "3d761703d691bb1f3f0b3bf91794fa118321ce1145930c4db4c879cb8c9c3a3c",
+  "build": 202701012330,
+  "label": "01.01 23:30",
+  "file": "orbita-update-202701012330.zip",
+  "size": 527700,
+  "sha256": "7dcb98a298ff1b15b5e525d044eb33a08984ae30c005afe3fd4211331c6b50a1",
   "notes": [
-    "Голосовой помощник по журналу Hov: «что такое хай / харви» → халвинг, «что такое дата вик» → боковик, «какой эр … ай» → RSI, «пи робот» → ты робот, «биткоин вырастет» → без прогнозов. Слово «Норбита» тоже узнаётся как «Орбита».",
-    "Voice assistant fixes from real usage log."
+    "Orion: новая версия — личные сообщения и группы по приглашению",
+    "Кнопка ✈ «В Orion» после снимка графика",
+    "Вход: первый месяц бесплатно"
   ],
-  "sig": "FjfTG0/DqjOs4OpFoj8yYtXFWcCwLxY6zjeOgWJb80j4ktUgj2IoBnUCK4AlrFOE+h3iobDVQqwTwWWctK/gBw=="
+  "sig": "f2ub7/EBGs5DnHt2vnteouVqGdkhtTbjcxwCClgkAajdZB9SuklV+wVXw63H/oIKqz5JoLcb2U6slOiVPlbyCg=="
 }
